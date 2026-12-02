@@ -9,8 +9,6 @@ Name | Type | Description | Notes
 **k8sVersion** | **String** | Версия Kubernetes | 
 **availabilityZone** | **String** | Зона доступности | [optional] 
 **networkDriver** | **String** | Тип используемого сетевого драйвера в кластере | 
-**isIngress** | **Boolean** | Логическое значение, которое показывает, использовать ли Ingress в кластере | [optional] 
-**isK8sDashboard** | **Boolean** | Логическое значение, которое показывает, использовать ли Kubernetes Dashboard в кластере | [optional] 
 **presetId** | **Number** | ID тарифа мастер-ноды. Нельзя передавать вместе с &#x60;configuration&#x60; | [optional] 
 **configuration** | [**ClusterInConfiguration**](ClusterInConfiguration.md) |  | [optional] 
 **masterNodesCount** | **Number** | Количество мастер нод | [optional] 

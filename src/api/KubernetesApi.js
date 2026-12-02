@@ -37,7 +37,6 @@ import NodeGroupsResponse from '../model/NodeGroupsResponse';
 import NodesResponse from '../model/NodesResponse';
 import PresetsResponse from '../model/PresetsResponse';
 import ReduceNodes from '../model/ReduceNodes';
-import ResourcesResponse from '../model/ResourcesResponse';
 
 /**
 * Kubernetes service.
@@ -612,49 +611,6 @@ export default class KubernetesApi {
       let returnType = NodesResponse;
       return this.apiClient.callApi(
         '/api/v1/k8s/clusters/{cluster_id}/groups/{group_id}/nodes', 'GET',
-        pathParams, queryParams, headerParams, formParams, postBody,
-        authNames, contentTypes, accepts, returnType, null, callback
-      );
-    }
-
-    /**
-     * Callback function to receive the result of the getClusterResources operation.
-     * @callback module:api/KubernetesApi~getClusterResourcesCallback
-     * @param {String} error Error message, if any.
-     * @param {module:model/ResourcesResponse} data The data returned by the service call.
-     * @param {String} response The complete HTTP response.
-     */
-
-    /**
-     * Получение ресурсов кластера
-     * Устаревший метод, работает только для старых кластеров. \\  Чтобы получить ресурсы кластера, отправьте GET-запрос в `/api/v1/k8s/clusters/{cluster_id}/resources`.
-     * @param {Number} clusterId ID кластера
-     * @param {module:api/KubernetesApi~getClusterResourcesCallback} callback The callback function, accepting three arguments: error, data, response
-     * data is of type: {@link module:model/ResourcesResponse}
-     */
-    getClusterResources(clusterId, callback) {
-      let postBody = null;
-      // verify the required parameter 'clusterId' is set
-      if (clusterId === undefined || clusterId === null) {
-        throw new Error("Missing the required parameter 'clusterId' when calling getClusterResources");
-      }
-
-      let pathParams = {
-        'cluster_id': clusterId
-      };
-      let queryParams = {
-      };
-      let headerParams = {
-      };
-      let formParams = {
-      };
-
-      let authNames = ['Bearer'];
-      let contentTypes = [];
-      let accepts = ['application/json'];
-      let returnType = ResourcesResponse;
-      return this.apiClient.callApi(
-        '/api/v1/k8s/clusters/{cluster_id}/resources', 'GET',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );

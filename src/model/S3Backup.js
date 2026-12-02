@@ -25,7 +25,7 @@ class S3Backup {
      * @alias module:model/S3Backup
      * @param id {String} ID резервной копии в формате UUID.
      * @param name {String} Название резервной копии. В текущей реализации всегда совпадает со значением `id`.
-     * @param status {module:model/S3Backup.StatusEnum} Статус резервной копии: `running` — копия создаётся, `success` — копия создана, `failed` — создать копию не удалось. Восстановить кластер можно только из копии со статусом `success`.
+     * @param status {module:model/S3Backup.StatusEnum} Статус резервной копии: `running` — копия создаётся, `success` — копия создана, `failed` — создать копию не удалось.
      * @param size {Number} Размер резервной копии в байтах.
      * @param progress {Number} Прогресс создания резервной копии, от 0 до 100.
      * @param type {module:model/S3Backup.TypeEnum} Тип резервной копии: `manual` — копия создана вручную, `auto` — копия создана по расписанию.
@@ -144,7 +144,7 @@ S3Backup.prototype['id'] = undefined;
 S3Backup.prototype['name'] = undefined;
 
 /**
- * Статус резервной копии: `running` — копия создаётся, `success` — копия создана, `failed` — создать копию не удалось. Восстановить кластер можно только из копии со статусом `success`.
+ * Статус резервной копии: `running` — копия создаётся, `success` — копия создана, `failed` — создать копию не удалось.
  * @member {module:model/S3Backup.StatusEnum} status
  */
 S3Backup.prototype['status'] = undefined;

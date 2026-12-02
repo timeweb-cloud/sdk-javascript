@@ -168,16 +168,6 @@
         done();
       });
     });
-    describe('getClusterResources', function() {
-      it('should call getClusterResources successfully', function(done) {
-        //uncomment below and update the code to test getClusterResources
-        //instance.getClusterResources(function(error) {
-        //  if (error) throw error;
-        //expect().to.be();
-        //});
-        done();
-      });
-    });
     describe('getClusters', function() {
       it('should call getClusters successfully', function(done) {
         //uncomment below and update the code to test getClusters

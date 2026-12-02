@@ -368,16 +368,6 @@
         done();
       });
     });
-    describe('restoreDatabaseFromS3Backup', function() {
-      it('should call restoreDatabaseFromS3Backup successfully', function(done) {
-        //uncomment below and update the code to test restoreDatabaseFromS3Backup
-        //instance.restoreDatabaseFromS3Backup(function(error) {
-        //  if (error) throw error;
-        //expect().to.be();
-        //});
-        done();
-      });
-    });
     describe('updateDatabaseAutoBackupsSettings', function() {
       it('should call updateDatabaseAutoBackupsSettings successfully', function(done) {
         //uncomment below and update the code to test updateDatabaseAutoBackupsSettings

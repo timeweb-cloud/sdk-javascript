@@ -84,18 +84,6 @@
       //expect(instance).to.be();
     });
 
-    it('should have the property isIngress (base name: "is_ingress")', function() {
-      // uncomment below and update the code to test the property isIngress
-      //var instance = new TimewebCloudApi.ClusterIn();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property isK8sDashboard (base name: "is_k8s_dashboard")', function() {
-      // uncomment below and update the code to test the property isK8sDashboard
-      //var instance = new TimewebCloudApi.ClusterIn();
-      //expect(instance).to.be();
-    });
-
     it('should have the property presetId (base name: "preset_id")', function() {
       // uncomment below and update the code to test the property presetId
       //var instance = new TimewebCloudApi.ClusterIn();

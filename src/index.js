@@ -724,12 +724,10 @@ import ResetAiSolutionChat200Response from './model/ResetAiSolutionChat200Respon
 import Resource from './model/Resource';
 import ResourceTransfer from './model/ResourceTransfer';
 import ResourceType from './model/ResourceType';
-import Resources from './model/Resources';
 import ResourcesListResult from './model/ResourcesListResult';
 import ResourcesReadParams from './model/ResourcesReadParams';
 import ResourcesReadResult from './model/ResourcesReadResult';
 import ResourcesReadResultContentsInner from './model/ResourcesReadResultContentsInner';
-import ResourcesResponse from './model/ResourcesResponse';
 import RestorePoint from './model/RestorePoint';
 import RetrievalMode from './model/RetrievalMode';
 import RetrievalModeRef from './model/RetrievalModeRef';
@@ -5260,12 +5258,6 @@ export {
     ResourceType,
 
     /**
-     * The Resources model constructor.
-     * @property {module:model/Resources}
-     */
-    Resources,
-
-    /**
      * The ResourcesListResult model constructor.
      * @property {module:model/ResourcesListResult}
      */
@@ -5288,12 +5280,6 @@ export {
      * @property {module:model/ResourcesReadResultContentsInner}
      */
     ResourcesReadResultContentsInner,
-
-    /**
-     * The ResourcesResponse model constructor.
-     * @property {module:model/ResourcesResponse}
-     */
-    ResourcesResponse,
 
     /**
      * The RestorePoint model constructor.

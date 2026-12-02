@@ -73,12 +73,6 @@ class ClusterIn {
             if (data.hasOwnProperty('network_driver')) {
                 obj['network_driver'] = ApiClient.convertToType(data['network_driver'], 'String');
             }
-            if (data.hasOwnProperty('is_ingress')) {
-                obj['is_ingress'] = ApiClient.convertToType(data['is_ingress'], 'Boolean');
-            }
-            if (data.hasOwnProperty('is_k8s_dashboard')) {
-                obj['is_k8s_dashboard'] = ApiClient.convertToType(data['is_k8s_dashboard'], 'Boolean');
-            }
             if (data.hasOwnProperty('preset_id')) {
                 obj['preset_id'] = ApiClient.convertToType(data['preset_id'], 'Number');
             }
@@ -210,18 +204,6 @@ ClusterIn.prototype['availability_zone'] = undefined;
  * @member {module:model/ClusterIn.NetworkDriverEnum} network_driver
  */
 ClusterIn.prototype['network_driver'] = undefined;
-
-/**
- * Логическое значение, которое показывает, использовать ли Ingress в кластере
- * @member {Boolean} is_ingress
- */
-ClusterIn.prototype['is_ingress'] = undefined;
-
-/**
- * Логическое значение, которое показывает, использовать ли Kubernetes Dashboard в кластере
- * @member {Boolean} is_k8s_dashboard
- */
-ClusterIn.prototype['is_k8s_dashboard'] = undefined;
 
 /**
  * ID тарифа мастер-ноды. Нельзя передавать вместе с `configuration`

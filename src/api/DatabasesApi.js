@@ -277,7 +277,7 @@ export default class DatabasesApi {
 
     /**
      * Создание S3-бэкапа базы данных
-     * Чтобы создать резервную копию кластера базы данных в объектном хранилище, отправьте POST-запрос на `/api/v2/databases/{db_id}/backups`.   Тело запроса необязательно: единственное поле `comment` можно не передавать. Тело ответа будет представлять собой объект JSON с ключом `backup`.   Копия создается асинхронно. Пока она создается, ее статус — `running`, и восстановиться из нее нельзя. Дождитесь статуса `success`, опрашивая `/api/v2/databases/{db_id}/backups/{backup_id}`.
+     * Метод устарел — используйте [POST /api/v1/dbs/{db_id}/backups](#operation/createDatabaseBackup).  Чтобы создать резервную копию кластера базы данных в объектном хранилище, отправьте POST-запрос на `/api/v2/databases/{db_id}/backups`.   Тело запроса необязательно: единственное поле `comment` можно не передавать. Тело ответа будет представлять собой объект JSON с ключом `backup`.   Копия создается асинхронно. Пока она создается, ее статус — `running`. Дождитесь статуса `success`, опрашивая `/api/v2/databases/{db_id}/backups/{backup_id}`.
      * @param {Number} dbId ID базы данных
      * @param {Object} opts Optional parameters
      * @param {module:model/CreateS3Backup} [createS3Backup] 
@@ -1531,54 +1531,6 @@ export default class DatabasesApi {
       let returnType = null;
       return this.apiClient.callApi(
         '/api/v1/dbs/{db_id}/backups/{backup_id}', 'PUT',
-        pathParams, queryParams, headerParams, formParams, postBody,
-        authNames, contentTypes, accepts, returnType, null, callback
-      );
-    }
-
-    /**
-     * Callback function to receive the result of the restoreDatabaseFromS3Backup operation.
-     * @callback module:api/DatabasesApi~restoreDatabaseFromS3BackupCallback
-     * @param {String} error Error message, if any.
-     * @param data This operation does not return a value.
-     * @param {String} response The complete HTTP response.
-     */
-
-    /**
-     * Восстановление базы данных из S3-бэкапа
-     * Чтобы восстановить кластер базы данных из резервной копии в объектном хранилище, отправьте POST-запрос на `/api/v2/databases/{db_id}/backups/{backup_id}/restore`.   Тела запроса нет, тело ответа пустое. Восстановиться можно только из копии со статусом `success`.   Сразу после запуска кластер переходит в статус `backup_recovery`. Пока восстановление не завершится, создание, изменение и удаление резервных копий, а также повторный запуск восстановления недоступны.
-     * @param {Number} dbId ID базы данных
-     * @param {String} backupId ID резервной копии в формате UUID
-     * @param {module:api/DatabasesApi~restoreDatabaseFromS3BackupCallback} callback The callback function, accepting three arguments: error, data, response
-     */
-    restoreDatabaseFromS3Backup(dbId, backupId, callback) {
-      let postBody = null;
-      // verify the required parameter 'dbId' is set
-      if (dbId === undefined || dbId === null) {
-        throw new Error("Missing the required parameter 'dbId' when calling restoreDatabaseFromS3Backup");
-      }
-      // verify the required parameter 'backupId' is set
-      if (backupId === undefined || backupId === null) {
-        throw new Error("Missing the required parameter 'backupId' when calling restoreDatabaseFromS3Backup");
-      }
-
-      let pathParams = {
-        'db_id': dbId,
-        'backup_id': backupId
-      };
-      let queryParams = {
-      };
-      let headerParams = {
-      };
-      let formParams = {
-      };
-
-      let authNames = ['Bearer'];
-      let contentTypes = [];
-      let accepts = ['application/json'];
-      let returnType = null;
-      return this.apiClient.callApi(
-        '/api/v2/databases/{db_id}/backups/{backup_id}/restore', 'POST',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );
