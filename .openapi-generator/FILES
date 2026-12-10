@@ -214,6 +214,7 @@ docs/ConnectTelegram.md
 docs/ContainerRegistryApi.md
 docs/ContainerRegistryPresetsInner.md
 docs/ContainerRegistryRepositoriesInner.md
+docs/ContainerRegistryRepositoriesTagsInner.md
 docs/CreateAdmin.md
 docs/CreateAgent.md
 docs/CreateAgent201Response.md
@@ -734,6 +735,7 @@ docs/RemoveIps.md
 docs/Replica.md
 docs/ReplicaDisk.md
 docs/RepositoriesResponse.md
+docs/RepositoriesTagsResponse.md
 docs/Repository.md
 docs/ResetAiSolutionChat.md
 docs/ResetAiSolutionChat200Response.md
@@ -745,6 +747,11 @@ docs/ResourcesReadParams.md
 docs/ResourcesReadResult.md
 docs/ResourcesReadResultContentsInner.md
 docs/RestorePoint.md
+docs/RetentionRuleIn.md
+docs/RetentionRuleOut.md
+docs/RetentionRulePeriod.md
+docs/RetentionRulesListResponse.md
+docs/RetentionRulesResponse.md
 docs/RetrievalMode.md
 docs/RetrievalModeRef.md
 docs/RouterEdit.md
@@ -904,6 +911,7 @@ docs/UpdateNotificationSettingsRequestSettingsInner.md
 docs/UpdateNotificationSettingsRequestSettingsInnerChannels.md
 docs/UpdatePerson.md
 docs/UpdateProject.md
+docs/UpdateRetentionRulesIn.md
 docs/UpdateRule.md
 docs/UpdateS3Backup.md
 docs/UpdateServer.md
@@ -1176,6 +1184,7 @@ src/model/ConnectSkills.js
 src/model/ConnectTelegram.js
 src/model/ContainerRegistryPresetsInner.js
 src/model/ContainerRegistryRepositoriesInner.js
+src/model/ContainerRegistryRepositoriesTagsInner.js
 src/model/CreateAdmin.js
 src/model/CreateAgent.js
 src/model/CreateAgent201Response.js
@@ -1682,6 +1691,7 @@ src/model/RemoveIps.js
 src/model/Replica.js
 src/model/ReplicaDisk.js
 src/model/RepositoriesResponse.js
+src/model/RepositoriesTagsResponse.js
 src/model/Repository.js
 src/model/ResetAiSolutionChat.js
 src/model/ResetAiSolutionChat200Response.js
@@ -1693,6 +1703,11 @@ src/model/ResourcesReadParams.js
 src/model/ResourcesReadResult.js
 src/model/ResourcesReadResultContentsInner.js
 src/model/RestorePoint.js
+src/model/RetentionRuleIn.js
+src/model/RetentionRuleOut.js
+src/model/RetentionRulePeriod.js
+src/model/RetentionRulesListResponse.js
+src/model/RetentionRulesResponse.js
 src/model/RetrievalMode.js
 src/model/RetrievalModeRef.js
 src/model/RouterEdit.js
@@ -1848,6 +1863,7 @@ src/model/UpdateNotificationSettingsRequestSettingsInner.js
 src/model/UpdateNotificationSettingsRequestSettingsInnerChannels.js
 src/model/UpdatePerson.js
 src/model/UpdateProject.js
+src/model/UpdateRetentionRulesIn.js
 src/model/UpdateRule.js
 src/model/UpdateS3Backup.js
 src/model/UpdateServer.js
@@ -2114,6 +2130,7 @@ test/model/ConnectSkills.spec.js
 test/model/ConnectTelegram.spec.js
 test/model/ContainerRegistryPresetsInner.spec.js
 test/model/ContainerRegistryRepositoriesInner.spec.js
+test/model/ContainerRegistryRepositoriesTagsInner.spec.js
 test/model/CreateAdmin.spec.js
 test/model/CreateAgent.spec.js
 test/model/CreateAgent201Response.spec.js
@@ -2620,6 +2637,7 @@ test/model/RemoveIps.spec.js
 test/model/Replica.spec.js
 test/model/ReplicaDisk.spec.js
 test/model/RepositoriesResponse.spec.js
+test/model/RepositoriesTagsResponse.spec.js
 test/model/Repository.spec.js
 test/model/ResetAiSolutionChat.spec.js
 test/model/ResetAiSolutionChat200Response.spec.js
@@ -2631,6 +2649,11 @@ test/model/ResourcesReadParams.spec.js
 test/model/ResourcesReadResult.spec.js
 test/model/ResourcesReadResultContentsInner.spec.js
 test/model/RestorePoint.spec.js
+test/model/RetentionRuleIn.spec.js
+test/model/RetentionRuleOut.spec.js
+test/model/RetentionRulePeriod.spec.js
+test/model/RetentionRulesListResponse.spec.js
+test/model/RetentionRulesResponse.spec.js
 test/model/RetrievalMode.spec.js
 test/model/RetrievalModeRef.spec.js
 test/model/RouterEdit.spec.js
@@ -2786,6 +2809,7 @@ test/model/UpdateNotificationSettingsRequestSettingsInner.spec.js
 test/model/UpdateNotificationSettingsRequestSettingsInnerChannels.spec.js
 test/model/UpdatePerson.spec.js
 test/model/UpdateProject.spec.js
+test/model/UpdateRetentionRulesIn.spec.js
 test/model/UpdateRule.spec.js
 test/model/UpdateS3Backup.spec.js
 test/model/UpdateServer.spec.js

@@ -10,7 +10,10 @@ Method | HTTP request | Description
 [**getRegistry**](ContainerRegistryApi.md#getRegistry) | **GET** /api/v1/container-registry/{registry_id} | Получение информации о реестре
 [**getRegistryPresets**](ContainerRegistryApi.md#getRegistryPresets) | **GET** /api/v1/container-registry/presets | Получение списка тарифов
 [**getRegistryRepositories**](ContainerRegistryApi.md#getRegistryRepositories) | **GET** /api/v1/container-registry/{registry_id}/repositories | Получение списка репозиториев
+[**getRegistryRepositoriesTags**](ContainerRegistryApi.md#getRegistryRepositoriesTags) | **GET** /api/v1/container-registry/{registry_id}/repositories/tags | Получение списка репозиториев и их тегов
+[**getRegistryRetentionRules**](ContainerRegistryApi.md#getRegistryRetentionRules) | **GET** /api/v1/container-registry/{registry_id}/retention-rules | Получение правил политики удаления образов
 [**updateRegistry**](ContainerRegistryApi.md#updateRegistry) | **PATCH** /api/v1/container-registry/{registry_id} | Обновление информации о реестре
+[**updateRegistryRetentionRules**](ContainerRegistryApi.md#updateRegistryRetentionRules) | **PUT** /api/v1/container-registry/{registry_id}/retention-rules | Сохранение правил политики удаления образов
 
 
 
@@ -300,6 +303,104 @@ Name | Type | Description  | Notes
 - **Accept**: application/json
 
 
+## getRegistryRepositoriesTags
+
+> RepositoriesTagsResponse getRegistryRepositoriesTags(registryId)
+
+Получение списка репозиториев и их тегов
+
+Чтобы получить облегчённый список репозиториев и имён их тегов без метаданных манифестов, отправьте GET-запрос на &#x60;/api/v1/container-registry/{registry_id}/repositories/tags&#x60;.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ContainerRegistryApi();
+let registryId = 1; // Number | ID реестра контейнеров
+apiInstance.getRegistryRepositoriesTags(registryId, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **registryId** | **Number**| ID реестра контейнеров | 
+
+### Return type
+
+[**RepositoriesTagsResponse**](RepositoriesTagsResponse.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+
+## getRegistryRetentionRules
+
+> RetentionRulesListResponse getRegistryRetentionRules(registryId)
+
+Получение правил политики удаления образов
+
+Чтобы получить список правил политики удаления (GC) реестра контейнеров, отправьте GET-запрос на &#x60;/api/v1/container-registry/{registry_id}/retention-rules&#x60;.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ContainerRegistryApi();
+let registryId = 1; // Number | ID реестра контейнеров
+apiInstance.getRegistryRetentionRules(registryId, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **registryId** | **Number**| ID реестра контейнеров | 
+
+### Return type
+
+[**RetentionRulesListResponse**](RetentionRulesListResponse.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+
 ## updateRegistry
 
 > RegistryResponse updateRegistry(registryId, registryEdit)
@@ -340,6 +441,57 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**RegistryResponse**](RegistryResponse.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: application/json
+- **Accept**: application/json
+
+
+## updateRegistryRetentionRules
+
+> RetentionRulesResponse updateRegistryRetentionRules(registryId, updateRetentionRulesIn)
+
+Сохранение правил политики удаления образов
+
+Чтобы полностью обновить правила политики удаления (GC) реестра контейнеров, отправьте PUT-запрос на &#x60;/api/v1/container-registry/{registry_id}/retention-rules&#x60;. Передача пустого массива &#x60;rules: []&#x60; удаляет все правила.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ContainerRegistryApi();
+let registryId = 1; // Number | ID реестра контейнеров
+let updateRetentionRulesIn = new TimewebCloudApi.UpdateRetentionRulesIn(); // UpdateRetentionRulesIn | 
+apiInstance.updateRegistryRetentionRules(registryId, updateRetentionRulesIn, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **registryId** | **Number**| ID реестра контейнеров | 
+ **updateRetentionRulesIn** | [**UpdateRetentionRulesIn**](UpdateRetentionRulesIn.md)|  | 
+
+### Return type
+
+[**RetentionRulesResponse**](RetentionRulesResponse.md)
 
 ### Authorization
 

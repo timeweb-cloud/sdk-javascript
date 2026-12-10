@@ -108,10 +108,40 @@
         done();
       });
     });
+    describe('getRegistryRepositoriesTags', function() {
+      it('should call getRegistryRepositoriesTags successfully', function(done) {
+        //uncomment below and update the code to test getRegistryRepositoriesTags
+        //instance.getRegistryRepositoriesTags(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('getRegistryRetentionRules', function() {
+      it('should call getRegistryRetentionRules successfully', function(done) {
+        //uncomment below and update the code to test getRegistryRetentionRules
+        //instance.getRegistryRetentionRules(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('updateRegistry', function() {
       it('should call updateRegistry successfully', function(done) {
         //uncomment below and update the code to test updateRegistry
         //instance.updateRegistry(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('updateRegistryRetentionRules', function() {
+      it('should call updateRegistryRetentionRules successfully', function(done) {
+        //uncomment below and update the code to test updateRegistryRetentionRules
+        //instance.updateRegistryRetentionRules(function(error) {
         //  if (error) throw error;
         //expect().to.be();
         //});

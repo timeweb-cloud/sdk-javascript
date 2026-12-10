@@ -464,7 +464,10 @@ Class | Method | HTTP request | Description
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistry**](docs/ContainerRegistryApi.md#getRegistry) | **GET** /api/v1/container-registry/{registry_id} | Получение информации о реестре
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistryPresets**](docs/ContainerRegistryApi.md#getRegistryPresets) | **GET** /api/v1/container-registry/presets | Получение списка тарифов
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistryRepositories**](docs/ContainerRegistryApi.md#getRegistryRepositories) | **GET** /api/v1/container-registry/{registry_id}/repositories | Получение списка репозиториев
+*TimewebCloudApi.ContainerRegistryApi* | [**getRegistryRepositoriesTags**](docs/ContainerRegistryApi.md#getRegistryRepositoriesTags) | **GET** /api/v1/container-registry/{registry_id}/repositories/tags | Получение списка репозиториев и их тегов
+*TimewebCloudApi.ContainerRegistryApi* | [**getRegistryRetentionRules**](docs/ContainerRegistryApi.md#getRegistryRetentionRules) | **GET** /api/v1/container-registry/{registry_id}/retention-rules | Получение правил политики удаления образов
 *TimewebCloudApi.ContainerRegistryApi* | [**updateRegistry**](docs/ContainerRegistryApi.md#updateRegistry) | **PATCH** /api/v1/container-registry/{registry_id} | Обновление информации о реестре
+*TimewebCloudApi.ContainerRegistryApi* | [**updateRegistryRetentionRules**](docs/ContainerRegistryApi.md#updateRegistryRetentionRules) | **PUT** /api/v1/container-registry/{registry_id}/retention-rules | Сохранение правил политики удаления образов
 *TimewebCloudApi.DatabasesApi* | [**createDatabaseBackup**](docs/DatabasesApi.md#createDatabaseBackup) | **POST** /api/v1/dbs/{db_id}/backups | Создание бэкапа базы данных
 *TimewebCloudApi.DatabasesApi* | [**createDatabaseBackupDownloadUrl**](docs/DatabasesApi.md#createDatabaseBackupDownloadUrl) | **POST** /api/v1/dbs/{db_id}/backups/{backup_id}/download-url | Получение ссылки для скачивания бэкапа базы данных
 *TimewebCloudApi.DatabasesApi* | [**createDatabaseCluster**](docs/DatabasesApi.md#createDatabaseCluster) | **POST** /api/v1/databases | Создание кластера базы данных
@@ -986,6 +989,7 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.ConnectTelegram](docs/ConnectTelegram.md)
  - [TimewebCloudApi.ContainerRegistryPresetsInner](docs/ContainerRegistryPresetsInner.md)
  - [TimewebCloudApi.ContainerRegistryRepositoriesInner](docs/ContainerRegistryRepositoriesInner.md)
+ - [TimewebCloudApi.ContainerRegistryRepositoriesTagsInner](docs/ContainerRegistryRepositoriesTagsInner.md)
  - [TimewebCloudApi.CreateAdmin](docs/CreateAdmin.md)
  - [TimewebCloudApi.CreateAgent](docs/CreateAgent.md)
  - [TimewebCloudApi.CreateAgent201Response](docs/CreateAgent201Response.md)
@@ -1492,6 +1496,7 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.Replica](docs/Replica.md)
  - [TimewebCloudApi.ReplicaDisk](docs/ReplicaDisk.md)
  - [TimewebCloudApi.RepositoriesResponse](docs/RepositoriesResponse.md)
+ - [TimewebCloudApi.RepositoriesTagsResponse](docs/RepositoriesTagsResponse.md)
  - [TimewebCloudApi.Repository](docs/Repository.md)
  - [TimewebCloudApi.ResetAiSolutionChat](docs/ResetAiSolutionChat.md)
  - [TimewebCloudApi.ResetAiSolutionChat200Response](docs/ResetAiSolutionChat200Response.md)
@@ -1503,6 +1508,11 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.ResourcesReadResult](docs/ResourcesReadResult.md)
  - [TimewebCloudApi.ResourcesReadResultContentsInner](docs/ResourcesReadResultContentsInner.md)
  - [TimewebCloudApi.RestorePoint](docs/RestorePoint.md)
+ - [TimewebCloudApi.RetentionRuleIn](docs/RetentionRuleIn.md)
+ - [TimewebCloudApi.RetentionRuleOut](docs/RetentionRuleOut.md)
+ - [TimewebCloudApi.RetentionRulePeriod](docs/RetentionRulePeriod.md)
+ - [TimewebCloudApi.RetentionRulesListResponse](docs/RetentionRulesListResponse.md)
+ - [TimewebCloudApi.RetentionRulesResponse](docs/RetentionRulesResponse.md)
  - [TimewebCloudApi.RetrievalMode](docs/RetrievalMode.md)
  - [TimewebCloudApi.RetrievalModeRef](docs/RetrievalModeRef.md)
  - [TimewebCloudApi.RouterEdit](docs/RouterEdit.md)
@@ -1658,6 +1668,7 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.UpdateNotificationSettingsRequestSettingsInnerChannels](docs/UpdateNotificationSettingsRequestSettingsInnerChannels.md)
  - [TimewebCloudApi.UpdatePerson](docs/UpdatePerson.md)
  - [TimewebCloudApi.UpdateProject](docs/UpdateProject.md)
+ - [TimewebCloudApi.UpdateRetentionRulesIn](docs/UpdateRetentionRulesIn.md)
  - [TimewebCloudApi.UpdateRule](docs/UpdateRule.md)
  - [TimewebCloudApi.UpdateS3Backup](docs/UpdateS3Backup.md)
  - [TimewebCloudApi.UpdateServer](docs/UpdateServer.md)

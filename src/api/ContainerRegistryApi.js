@@ -13,6 +13,7 @@
 
 
 import ApiClient from "../ApiClient";
+import ComponentsSchemasBaseError from '../model/ComponentsSchemasBaseError';
 import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
 import GetFinances400Response from '../model/GetFinances400Response';
 import GetFinances401Response from '../model/GetFinances401Response';
@@ -24,7 +25,11 @@ import RegistryEdit from '../model/RegistryEdit';
 import RegistryIn from '../model/RegistryIn';
 import RegistryResponse from '../model/RegistryResponse';
 import RepositoriesResponse from '../model/RepositoriesResponse';
+import RepositoriesTagsResponse from '../model/RepositoriesTagsResponse';
+import RetentionRulesListResponse from '../model/RetentionRulesListResponse';
+import RetentionRulesResponse from '../model/RetentionRulesResponse';
 import SchemasPresetsResponse from '../model/SchemasPresetsResponse';
+import UpdateRetentionRulesIn from '../model/UpdateRetentionRulesIn';
 
 /**
 * ContainerRegistry service.
@@ -290,6 +295,92 @@ export default class ContainerRegistryApi {
     }
 
     /**
+     * Callback function to receive the result of the getRegistryRepositoriesTags operation.
+     * @callback module:api/ContainerRegistryApi~getRegistryRepositoriesTagsCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/RepositoriesTagsResponse} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Получение списка репозиториев и их тегов
+     * Чтобы получить облегчённый список репозиториев и имён их тегов без метаданных манифестов, отправьте GET-запрос на `/api/v1/container-registry/{registry_id}/repositories/tags`.
+     * @param {Number} registryId ID реестра контейнеров
+     * @param {module:api/ContainerRegistryApi~getRegistryRepositoriesTagsCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/RepositoriesTagsResponse}
+     */
+    getRegistryRepositoriesTags(registryId, callback) {
+      let postBody = null;
+      // verify the required parameter 'registryId' is set
+      if (registryId === undefined || registryId === null) {
+        throw new Error("Missing the required parameter 'registryId' when calling getRegistryRepositoriesTags");
+      }
+
+      let pathParams = {
+        'registry_id': registryId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = RepositoriesTagsResponse;
+      return this.apiClient.callApi(
+        '/api/v1/container-registry/{registry_id}/repositories/tags', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the getRegistryRetentionRules operation.
+     * @callback module:api/ContainerRegistryApi~getRegistryRetentionRulesCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/RetentionRulesListResponse} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Получение правил политики удаления образов
+     * Чтобы получить список правил политики удаления (GC) реестра контейнеров, отправьте GET-запрос на `/api/v1/container-registry/{registry_id}/retention-rules`.
+     * @param {Number} registryId ID реестра контейнеров
+     * @param {module:api/ContainerRegistryApi~getRegistryRetentionRulesCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/RetentionRulesListResponse}
+     */
+    getRegistryRetentionRules(registryId, callback) {
+      let postBody = null;
+      // verify the required parameter 'registryId' is set
+      if (registryId === undefined || registryId === null) {
+        throw new Error("Missing the required parameter 'registryId' when calling getRegistryRetentionRules");
+      }
+
+      let pathParams = {
+        'registry_id': registryId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = RetentionRulesListResponse;
+      return this.apiClient.callApi(
+        '/api/v1/container-registry/{registry_id}/retention-rules', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
      * Callback function to receive the result of the updateRegistry operation.
      * @callback module:api/ContainerRegistryApi~updateRegistryCallback
      * @param {String} error Error message, if any.
@@ -332,6 +423,54 @@ export default class ContainerRegistryApi {
       let returnType = RegistryResponse;
       return this.apiClient.callApi(
         '/api/v1/container-registry/{registry_id}', 'PATCH',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the updateRegistryRetentionRules operation.
+     * @callback module:api/ContainerRegistryApi~updateRegistryRetentionRulesCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/RetentionRulesResponse} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Сохранение правил политики удаления образов
+     * Чтобы полностью обновить правила политики удаления (GC) реестра контейнеров, отправьте PUT-запрос на `/api/v1/container-registry/{registry_id}/retention-rules`. Передача пустого массива `rules: []` удаляет все правила.
+     * @param {Number} registryId ID реестра контейнеров
+     * @param {module:model/UpdateRetentionRulesIn} updateRetentionRulesIn 
+     * @param {module:api/ContainerRegistryApi~updateRegistryRetentionRulesCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/RetentionRulesResponse}
+     */
+    updateRegistryRetentionRules(registryId, updateRetentionRulesIn, callback) {
+      let postBody = updateRetentionRulesIn;
+      // verify the required parameter 'registryId' is set
+      if (registryId === undefined || registryId === null) {
+        throw new Error("Missing the required parameter 'registryId' when calling updateRegistryRetentionRules");
+      }
+      // verify the required parameter 'updateRetentionRulesIn' is set
+      if (updateRetentionRulesIn === undefined || updateRetentionRulesIn === null) {
+        throw new Error("Missing the required parameter 'updateRetentionRulesIn' when calling updateRegistryRetentionRules");
+      }
+
+      let pathParams = {
+        'registry_id': registryId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = ['application/json'];
+      let accepts = ['application/json'];
+      let returnType = RetentionRulesResponse;
+      return this.apiClient.callApi(
+        '/api/v1/container-registry/{registry_id}/retention-rules', 'PUT',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );

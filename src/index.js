@@ -212,6 +212,7 @@ import ConnectSkills from './model/ConnectSkills';
 import ConnectTelegram from './model/ConnectTelegram';
 import ContainerRegistryPresetsInner from './model/ContainerRegistryPresetsInner';
 import ContainerRegistryRepositoriesInner from './model/ContainerRegistryRepositoriesInner';
+import ContainerRegistryRepositoriesTagsInner from './model/ContainerRegistryRepositoriesTagsInner';
 import CreateAdmin from './model/CreateAdmin';
 import CreateAgent from './model/CreateAgent';
 import CreateAgent201Response from './model/CreateAgent201Response';
@@ -718,6 +719,7 @@ import RemoveIps from './model/RemoveIps';
 import Replica from './model/Replica';
 import ReplicaDisk from './model/ReplicaDisk';
 import RepositoriesResponse from './model/RepositoriesResponse';
+import RepositoriesTagsResponse from './model/RepositoriesTagsResponse';
 import Repository from './model/Repository';
 import ResetAiSolutionChat from './model/ResetAiSolutionChat';
 import ResetAiSolutionChat200Response from './model/ResetAiSolutionChat200Response';
@@ -729,6 +731,11 @@ import ResourcesReadParams from './model/ResourcesReadParams';
 import ResourcesReadResult from './model/ResourcesReadResult';
 import ResourcesReadResultContentsInner from './model/ResourcesReadResultContentsInner';
 import RestorePoint from './model/RestorePoint';
+import RetentionRuleIn from './model/RetentionRuleIn';
+import RetentionRuleOut from './model/RetentionRuleOut';
+import RetentionRulePeriod from './model/RetentionRulePeriod';
+import RetentionRulesListResponse from './model/RetentionRulesListResponse';
+import RetentionRulesResponse from './model/RetentionRulesResponse';
 import RetrievalMode from './model/RetrievalMode';
 import RetrievalModeRef from './model/RetrievalModeRef';
 import RouterEdit from './model/RouterEdit';
@@ -884,6 +891,7 @@ import UpdateNotificationSettingsRequestSettingsInner from './model/UpdateNotifi
 import UpdateNotificationSettingsRequestSettingsInnerChannels from './model/UpdateNotificationSettingsRequestSettingsInnerChannels';
 import UpdatePerson from './model/UpdatePerson';
 import UpdateProject from './model/UpdateProject';
+import UpdateRetentionRulesIn from './model/UpdateRetentionRulesIn';
 import UpdateRule from './model/UpdateRule';
 import UpdateS3Backup from './model/UpdateS3Backup';
 import UpdateServer from './model/UpdateServer';
@@ -2184,6 +2192,12 @@ export {
      * @property {module:model/ContainerRegistryRepositoriesInner}
      */
     ContainerRegistryRepositoriesInner,
+
+    /**
+     * The ContainerRegistryRepositoriesTagsInner model constructor.
+     * @property {module:model/ContainerRegistryRepositoriesTagsInner}
+     */
+    ContainerRegistryRepositoriesTagsInner,
 
     /**
      * The CreateAdmin model constructor.
@@ -5222,6 +5236,12 @@ export {
     RepositoriesResponse,
 
     /**
+     * The RepositoriesTagsResponse model constructor.
+     * @property {module:model/RepositoriesTagsResponse}
+     */
+    RepositoriesTagsResponse,
+
+    /**
      * The Repository model constructor.
      * @property {module:model/Repository}
      */
@@ -5286,6 +5306,36 @@ export {
      * @property {module:model/RestorePoint}
      */
     RestorePoint,
+
+    /**
+     * The RetentionRuleIn model constructor.
+     * @property {module:model/RetentionRuleIn}
+     */
+    RetentionRuleIn,
+
+    /**
+     * The RetentionRuleOut model constructor.
+     * @property {module:model/RetentionRuleOut}
+     */
+    RetentionRuleOut,
+
+    /**
+     * The RetentionRulePeriod model constructor.
+     * @property {module:model/RetentionRulePeriod}
+     */
+    RetentionRulePeriod,
+
+    /**
+     * The RetentionRulesListResponse model constructor.
+     * @property {module:model/RetentionRulesListResponse}
+     */
+    RetentionRulesListResponse,
+
+    /**
+     * The RetentionRulesResponse model constructor.
+     * @property {module:model/RetentionRulesResponse}
+     */
+    RetentionRulesResponse,
 
     /**
      * The RetrievalMode model constructor.
@@ -6216,6 +6266,12 @@ export {
      * @property {module:model/UpdateProject}
      */
     UpdateProject,
+
+    /**
+     * The UpdateRetentionRulesIn model constructor.
+     * @property {module:model/UpdateRetentionRulesIn}
+     */
+    UpdateRetentionRulesIn,
 
     /**
      * The UpdateRule model constructor.
