@@ -14,6 +14,7 @@
 
 import ApiClient from "../ApiClient";
 import ComponentsSchemasBaseError from '../model/ComponentsSchemasBaseError';
+import GcScansListResponse from '../model/GcScansListResponse';
 import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
 import GetFinances400Response from '../model/GetFinances400Response';
 import GetFinances401Response from '../model/GetFinances401Response';
@@ -29,6 +30,7 @@ import RepositoriesTagsResponse from '../model/RepositoriesTagsResponse';
 import RetentionRulesListResponse from '../model/RetentionRulesListResponse';
 import RetentionRulesResponse from '../model/RetentionRulesResponse';
 import SchemasPresetsResponse from '../model/SchemasPresetsResponse';
+import StartGcScanResponse from '../model/StartGcScanResponse';
 import UpdateRetentionRulesIn from '../model/UpdateRetentionRulesIn';
 
 /**
@@ -215,6 +217,110 @@ export default class ContainerRegistryApi {
     }
 
     /**
+     * Callback function to receive the result of the getRegistryGcScanReport operation.
+     * @callback module:api/ContainerRegistryApi~getRegistryGcScanReportCallback
+     * @param {String} error Error message, if any.
+     * @param {File} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Скачивание текстового отчёта сканирования реестра
+     * Чтобы скачать `.txt`-отчёт по выбранному сканированию с перечнем тегов к удалению, отправьте GET-запрос на `/api/v1/container-registry/{registry_id}/gc-scans/{scan_id}/report`.
+     * @param {Number} registryId ID реестра контейнеров
+     * @param {Number} scanId ID сканирования
+     * @param {Object} opts Optional parameters
+     * @param {module:model/String} [lang = 'RU')] Язык отчёта
+     * @param {String} [tz = 'Europe/Moscow')] IANA-таймзона для форматирования даты в отчёте
+     * @param {module:api/ContainerRegistryApi~getRegistryGcScanReportCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link File}
+     */
+    getRegistryGcScanReport(registryId, scanId, opts, callback) {
+      opts = opts || {};
+      let postBody = null;
+      // verify the required parameter 'registryId' is set
+      if (registryId === undefined || registryId === null) {
+        throw new Error("Missing the required parameter 'registryId' when calling getRegistryGcScanReport");
+      }
+      // verify the required parameter 'scanId' is set
+      if (scanId === undefined || scanId === null) {
+        throw new Error("Missing the required parameter 'scanId' when calling getRegistryGcScanReport");
+      }
+
+      let pathParams = {
+        'registry_id': registryId,
+        'scan_id': scanId
+      };
+      let queryParams = {
+        'lang': opts['lang'],
+        'tz': opts['tz']
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['text/plain', 'application/json'];
+      let returnType = File;
+      return this.apiClient.callApi(
+        '/api/v1/container-registry/{registry_id}/gc-scans/{scan_id}/report', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the getRegistryGcScans operation.
+     * @callback module:api/ContainerRegistryApi~getRegistryGcScansCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/GcScansListResponse} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Получение истории сканирований реестра
+     * Чтобы получить пагинированный список завершённых ручных сканирований реестра контейнеров и флаг текущего выполнения `is_running`, отправьте GET-запрос на `/api/v1/container-registry/{registry_id}/gc-scans`.
+     * @param {Number} registryId ID реестра контейнеров
+     * @param {Object} opts Optional parameters
+     * @param {Number} [limit = 10)] Размер страницы
+     * @param {Number} [offset = 0)] Смещение страницы
+     * @param {module:api/ContainerRegistryApi~getRegistryGcScansCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/GcScansListResponse}
+     */
+    getRegistryGcScans(registryId, opts, callback) {
+      opts = opts || {};
+      let postBody = null;
+      // verify the required parameter 'registryId' is set
+      if (registryId === undefined || registryId === null) {
+        throw new Error("Missing the required parameter 'registryId' when calling getRegistryGcScans");
+      }
+
+      let pathParams = {
+        'registry_id': registryId
+      };
+      let queryParams = {
+        'limit': opts['limit'],
+        'offset': opts['offset']
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = GcScansListResponse;
+      return this.apiClient.callApi(
+        '/api/v1/container-registry/{registry_id}/gc-scans', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
      * Callback function to receive the result of the getRegistryPresets operation.
      * @callback module:api/ContainerRegistryApi~getRegistryPresetsCallback
      * @param {String} error Error message, if any.
@@ -375,6 +481,49 @@ export default class ContainerRegistryApi {
       let returnType = RetentionRulesListResponse;
       return this.apiClient.callApi(
         '/api/v1/container-registry/{registry_id}/retention-rules', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the startRegistryGcScan operation.
+     * @callback module:api/ContainerRegistryApi~startRegistryGcScanCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/StartGcScanResponse} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Запуск ручного сканирования реестра
+     * Чтобы асинхронно запустить пробное (`dry-run`) сканирование реестра без удаления образов, отправьте POST-запрос на `/api/v1/container-registry/{registry_id}/gc-scans`. Статус завершения можно отслеживать через GET-запрос на `/api/v1/container-registry/{registry_id}/gc-scans` по полю `is_running`.
+     * @param {Number} registryId ID реестра контейнеров
+     * @param {module:api/ContainerRegistryApi~startRegistryGcScanCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/StartGcScanResponse}
+     */
+    startRegistryGcScan(registryId, callback) {
+      let postBody = null;
+      // verify the required parameter 'registryId' is set
+      if (registryId === undefined || registryId === null) {
+        throw new Error("Missing the required parameter 'registryId' when calling startRegistryGcScan");
+      }
+
+      let pathParams = {
+        'registry_id': registryId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = StartGcScanResponse;
+      return this.apiClient.callApi(
+        '/api/v1/container-registry/{registry_id}/gc-scans', 'POST',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );

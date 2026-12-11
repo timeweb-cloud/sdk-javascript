@@ -416,6 +416,8 @@ docs/ForwardingOutgoingIsDisabled.md
 docs/ForwardingOutgoingIsEnabled.md
 docs/Frameworks.md
 docs/Free.md
+docs/GcScanOut.md
+docs/GcScansListResponse.md
 docs/GetAccountStatus200Response.md
 docs/GetAccountStatus403Response.md
 docs/GetAgentBotMaxBots200Response.md
@@ -657,6 +659,7 @@ docs/MailboxesBatchV2.md
 docs/MasterPresetOutApi.md
 docs/Meta.md
 docs/Meta1.md
+docs/Meta2.md
 docs/Model.md
 docs/ModelBatch.md
 docs/ModelParamInfo.md
@@ -826,6 +829,7 @@ docs/SpamProtectionIsDisabled.md
 docs/SpamProtectionIsEnabled.md
 docs/SshKey.md
 docs/SshKeyUsedByInner.md
+docs/StartGcScanResponse.md
 docs/StaticRouteIn.md
 docs/StaticRouteOut.md
 docs/StaticRouteResponse.md
@@ -1381,6 +1385,8 @@ src/model/ForwardingOutgoingIsDisabled.js
 src/model/ForwardingOutgoingIsEnabled.js
 src/model/Frameworks.js
 src/model/Free.js
+src/model/GcScanOut.js
+src/model/GcScansListResponse.js
 src/model/GetAccountStatus200Response.js
 src/model/GetAccountStatus403Response.js
 src/model/GetAgentBotMaxBots200Response.js
@@ -1616,6 +1622,7 @@ src/model/MailboxesBatchV2.js
 src/model/MasterPresetOutApi.js
 src/model/Meta.js
 src/model/Meta1.js
+src/model/Meta2.js
 src/model/Model.js
 src/model/ModelBatch.js
 src/model/ModelParamInfo.js
@@ -1778,6 +1785,7 @@ src/model/SpamProtectionIsDisabled.js
 src/model/SpamProtectionIsEnabled.js
 src/model/SshKey.js
 src/model/SshKeyUsedByInner.js
+src/model/StartGcScanResponse.js
 src/model/StaticRouteIn.js
 src/model/StaticRouteOut.js
 src/model/StaticRouteResponse.js
@@ -2327,6 +2335,8 @@ test/model/ForwardingOutgoingIsDisabled.spec.js
 test/model/ForwardingOutgoingIsEnabled.spec.js
 test/model/Frameworks.spec.js
 test/model/Free.spec.js
+test/model/GcScanOut.spec.js
+test/model/GcScansListResponse.spec.js
 test/model/GetAccountStatus200Response.spec.js
 test/model/GetAccountStatus403Response.spec.js
 test/model/GetAgentBotMaxBots200Response.spec.js
@@ -2562,6 +2572,7 @@ test/model/MailboxesBatchV2.spec.js
 test/model/MasterPresetOutApi.spec.js
 test/model/Meta.spec.js
 test/model/Meta1.spec.js
+test/model/Meta2.spec.js
 test/model/Model.spec.js
 test/model/ModelBatch.spec.js
 test/model/ModelParamInfo.spec.js
@@ -2724,6 +2735,7 @@ test/model/SpamProtectionIsDisabled.spec.js
 test/model/SpamProtectionIsEnabled.spec.js
 test/model/SshKey.spec.js
 test/model/SshKeyUsedByInner.spec.js
+test/model/StartGcScanResponse.spec.js
 test/model/StaticRouteIn.spec.js
 test/model/StaticRouteOut.spec.js
 test/model/StaticRouteResponse.spec.js

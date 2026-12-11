@@ -409,6 +409,8 @@ import ForwardingOutgoingIsDisabled from './model/ForwardingOutgoingIsDisabled';
 import ForwardingOutgoingIsEnabled from './model/ForwardingOutgoingIsEnabled';
 import Frameworks from './model/Frameworks';
 import Free from './model/Free';
+import GcScanOut from './model/GcScanOut';
+import GcScansListResponse from './model/GcScansListResponse';
 import GetAccountStatus200Response from './model/GetAccountStatus200Response';
 import GetAccountStatus403Response from './model/GetAccountStatus403Response';
 import GetAgentBotMaxBots200Response from './model/GetAgentBotMaxBots200Response';
@@ -644,6 +646,7 @@ import MailboxesBatchV2 from './model/MailboxesBatchV2';
 import MasterPresetOutApi from './model/MasterPresetOutApi';
 import Meta from './model/Meta';
 import Meta1 from './model/Meta1';
+import Meta2 from './model/Meta2';
 import Model from './model/Model';
 import ModelBatch from './model/ModelBatch';
 import ModelParamInfo from './model/ModelParamInfo';
@@ -806,6 +809,7 @@ import SpamProtectionIsDisabled from './model/SpamProtectionIsDisabled';
 import SpamProtectionIsEnabled from './model/SpamProtectionIsEnabled';
 import SshKey from './model/SshKey';
 import SshKeyUsedByInner from './model/SshKeyUsedByInner';
+import StartGcScanResponse from './model/StartGcScanResponse';
 import StaticRouteIn from './model/StaticRouteIn';
 import StaticRouteOut from './model/StaticRouteOut';
 import StaticRouteResponse from './model/StaticRouteResponse';
@@ -3376,6 +3380,18 @@ export {
     Free,
 
     /**
+     * The GcScanOut model constructor.
+     * @property {module:model/GcScanOut}
+     */
+    GcScanOut,
+
+    /**
+     * The GcScansListResponse model constructor.
+     * @property {module:model/GcScansListResponse}
+     */
+    GcScansListResponse,
+
+    /**
      * The GetAccountStatus200Response model constructor.
      * @property {module:model/GetAccountStatus200Response}
      */
@@ -4786,6 +4802,12 @@ export {
     Meta1,
 
     /**
+     * The Meta2 model constructor.
+     * @property {module:model/Meta2}
+     */
+    Meta2,
+
+    /**
      * The Model model constructor.
      * @property {module:model/Model}
      */
@@ -5756,6 +5778,12 @@ export {
      * @property {module:model/SshKeyUsedByInner}
      */
     SshKeyUsedByInner,
+
+    /**
+     * The StartGcScanResponse model constructor.
+     * @property {module:model/StartGcScanResponse}
+     */
+    StartGcScanResponse,
 
     /**
      * The StaticRouteIn model constructor.

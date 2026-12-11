@@ -88,6 +88,26 @@
         done();
       });
     });
+    describe('getRegistryGcScanReport', function() {
+      it('should call getRegistryGcScanReport successfully', function(done) {
+        //uncomment below and update the code to test getRegistryGcScanReport
+        //instance.getRegistryGcScanReport(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('getRegistryGcScans', function() {
+      it('should call getRegistryGcScans successfully', function(done) {
+        //uncomment below and update the code to test getRegistryGcScans
+        //instance.getRegistryGcScans(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('getRegistryPresets', function() {
       it('should call getRegistryPresets successfully', function(done) {
         //uncomment below and update the code to test getRegistryPresets
@@ -122,6 +142,16 @@
       it('should call getRegistryRetentionRules successfully', function(done) {
         //uncomment below and update the code to test getRegistryRetentionRules
         //instance.getRegistryRetentionRules(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('startRegistryGcScan', function() {
+      it('should call startRegistryGcScan successfully', function(done) {
+        //uncomment below and update the code to test startRegistryGcScan
+        //instance.startRegistryGcScan(function(error) {
         //  if (error) throw error;
         //expect().to.be();
         //});

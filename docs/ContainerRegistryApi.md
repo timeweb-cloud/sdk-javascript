@@ -8,10 +8,13 @@ Method | HTTP request | Description
 [**deleteRegistry**](ContainerRegistryApi.md#deleteRegistry) | **DELETE** /api/v1/container-registry/{registry_id} | Удаление реестра
 [**getRegistries**](ContainerRegistryApi.md#getRegistries) | **GET** /api/v1/container-registry | Получение списка реестров контейнеров
 [**getRegistry**](ContainerRegistryApi.md#getRegistry) | **GET** /api/v1/container-registry/{registry_id} | Получение информации о реестре
+[**getRegistryGcScanReport**](ContainerRegistryApi.md#getRegistryGcScanReport) | **GET** /api/v1/container-registry/{registry_id}/gc-scans/{scan_id}/report | Скачивание текстового отчёта сканирования реестра
+[**getRegistryGcScans**](ContainerRegistryApi.md#getRegistryGcScans) | **GET** /api/v1/container-registry/{registry_id}/gc-scans | Получение истории сканирований реестра
 [**getRegistryPresets**](ContainerRegistryApi.md#getRegistryPresets) | **GET** /api/v1/container-registry/presets | Получение списка тарифов
 [**getRegistryRepositories**](ContainerRegistryApi.md#getRegistryRepositories) | **GET** /api/v1/container-registry/{registry_id}/repositories | Получение списка репозиториев
 [**getRegistryRepositoriesTags**](ContainerRegistryApi.md#getRegistryRepositoriesTags) | **GET** /api/v1/container-registry/{registry_id}/repositories/tags | Получение списка репозиториев и их тегов
 [**getRegistryRetentionRules**](ContainerRegistryApi.md#getRegistryRetentionRules) | **GET** /api/v1/container-registry/{registry_id}/retention-rules | Получение правил политики удаления образов
+[**startRegistryGcScan**](ContainerRegistryApi.md#startRegistryGcScan) | **POST** /api/v1/container-registry/{registry_id}/gc-scans | Запуск ручного сканирования реестра
 [**updateRegistry**](ContainerRegistryApi.md#updateRegistry) | **PATCH** /api/v1/container-registry/{registry_id} | Обновление информации о реестре
 [**updateRegistryRetentionRules**](ContainerRegistryApi.md#updateRegistryRetentionRules) | **PUT** /api/v1/container-registry/{registry_id}/retention-rules | Сохранение правил политики удаления образов
 
@@ -209,6 +212,118 @@ Name | Type | Description  | Notes
 - **Accept**: application/json
 
 
+## getRegistryGcScanReport
+
+> File getRegistryGcScanReport(registryId, scanId, opts)
+
+Скачивание текстового отчёта сканирования реестра
+
+Чтобы скачать &#x60;.txt&#x60;-отчёт по выбранному сканированию с перечнем тегов к удалению, отправьте GET-запрос на &#x60;/api/v1/container-registry/{registry_id}/gc-scans/{scan_id}/report&#x60;.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ContainerRegistryApi();
+let registryId = 1; // Number | ID реестра контейнеров
+let scanId = 1; // Number | ID сканирования
+let opts = {
+  'lang': RU, // String | Язык отчёта
+  'tz': Europe/Moscow // String | IANA-таймзона для форматирования даты в отчёте
+};
+apiInstance.getRegistryGcScanReport(registryId, scanId, opts, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **registryId** | **Number**| ID реестра контейнеров | 
+ **scanId** | **Number**| ID сканирования | 
+ **lang** | **String**| Язык отчёта | [optional] [default to &#39;RU&#39;]
+ **tz** | **String**| IANA-таймзона для форматирования даты в отчёте | [optional] [default to &#39;Europe/Moscow&#39;]
+
+### Return type
+
+**File**
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: text/plain, application/json
+
+
+## getRegistryGcScans
+
+> GcScansListResponse getRegistryGcScans(registryId, opts)
+
+Получение истории сканирований реестра
+
+Чтобы получить пагинированный список завершённых ручных сканирований реестра контейнеров и флаг текущего выполнения &#x60;is_running&#x60;, отправьте GET-запрос на &#x60;/api/v1/container-registry/{registry_id}/gc-scans&#x60;.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ContainerRegistryApi();
+let registryId = 1; // Number | ID реестра контейнеров
+let opts = {
+  'limit': 10, // Number | Размер страницы
+  'offset': 0 // Number | Смещение страницы
+};
+apiInstance.getRegistryGcScans(registryId, opts, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **registryId** | **Number**| ID реестра контейнеров | 
+ **limit** | **Number**| Размер страницы | [optional] [default to 10]
+ **offset** | **Number**| Смещение страницы | [optional] [default to 0]
+
+### Return type
+
+[**GcScansListResponse**](GcScansListResponse.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+
 ## getRegistryPresets
 
 > SchemasPresetsResponse getRegistryPresets()
@@ -390,6 +505,55 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**RetentionRulesListResponse**](RetentionRulesListResponse.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+
+## startRegistryGcScan
+
+> StartGcScanResponse startRegistryGcScan(registryId)
+
+Запуск ручного сканирования реестра
+
+Чтобы асинхронно запустить пробное (&#x60;dry-run&#x60;) сканирование реестра без удаления образов, отправьте POST-запрос на &#x60;/api/v1/container-registry/{registry_id}/gc-scans&#x60;. Статус завершения можно отслеживать через GET-запрос на &#x60;/api/v1/container-registry/{registry_id}/gc-scans&#x60; по полю &#x60;is_running&#x60;.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ContainerRegistryApi();
+let registryId = 1; // Number | ID реестра контейнеров
+apiInstance.startRegistryGcScan(registryId, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **registryId** | **Number**| ID реестра контейнеров | 
+
+### Return type
+
+[**StartGcScanResponse**](StartGcScanResponse.md)
 
 ### Authorization
 

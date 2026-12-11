@@ -462,10 +462,13 @@ Class | Method | HTTP request | Description
 *TimewebCloudApi.ContainerRegistryApi* | [**deleteRegistry**](docs/ContainerRegistryApi.md#deleteRegistry) | **DELETE** /api/v1/container-registry/{registry_id} | Удаление реестра
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistries**](docs/ContainerRegistryApi.md#getRegistries) | **GET** /api/v1/container-registry | Получение списка реестров контейнеров
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistry**](docs/ContainerRegistryApi.md#getRegistry) | **GET** /api/v1/container-registry/{registry_id} | Получение информации о реестре
+*TimewebCloudApi.ContainerRegistryApi* | [**getRegistryGcScanReport**](docs/ContainerRegistryApi.md#getRegistryGcScanReport) | **GET** /api/v1/container-registry/{registry_id}/gc-scans/{scan_id}/report | Скачивание текстового отчёта сканирования реестра
+*TimewebCloudApi.ContainerRegistryApi* | [**getRegistryGcScans**](docs/ContainerRegistryApi.md#getRegistryGcScans) | **GET** /api/v1/container-registry/{registry_id}/gc-scans | Получение истории сканирований реестра
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistryPresets**](docs/ContainerRegistryApi.md#getRegistryPresets) | **GET** /api/v1/container-registry/presets | Получение списка тарифов
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistryRepositories**](docs/ContainerRegistryApi.md#getRegistryRepositories) | **GET** /api/v1/container-registry/{registry_id}/repositories | Получение списка репозиториев
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistryRepositoriesTags**](docs/ContainerRegistryApi.md#getRegistryRepositoriesTags) | **GET** /api/v1/container-registry/{registry_id}/repositories/tags | Получение списка репозиториев и их тегов
 *TimewebCloudApi.ContainerRegistryApi* | [**getRegistryRetentionRules**](docs/ContainerRegistryApi.md#getRegistryRetentionRules) | **GET** /api/v1/container-registry/{registry_id}/retention-rules | Получение правил политики удаления образов
+*TimewebCloudApi.ContainerRegistryApi* | [**startRegistryGcScan**](docs/ContainerRegistryApi.md#startRegistryGcScan) | **POST** /api/v1/container-registry/{registry_id}/gc-scans | Запуск ручного сканирования реестра
 *TimewebCloudApi.ContainerRegistryApi* | [**updateRegistry**](docs/ContainerRegistryApi.md#updateRegistry) | **PATCH** /api/v1/container-registry/{registry_id} | Обновление информации о реестре
 *TimewebCloudApi.ContainerRegistryApi* | [**updateRegistryRetentionRules**](docs/ContainerRegistryApi.md#updateRegistryRetentionRules) | **PUT** /api/v1/container-registry/{registry_id}/retention-rules | Сохранение правил политики удаления образов
 *TimewebCloudApi.DatabasesApi* | [**createDatabaseBackup**](docs/DatabasesApi.md#createDatabaseBackup) | **POST** /api/v1/dbs/{db_id}/backups | Создание бэкапа базы данных
@@ -1186,6 +1189,8 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.ForwardingOutgoingIsEnabled](docs/ForwardingOutgoingIsEnabled.md)
  - [TimewebCloudApi.Frameworks](docs/Frameworks.md)
  - [TimewebCloudApi.Free](docs/Free.md)
+ - [TimewebCloudApi.GcScanOut](docs/GcScanOut.md)
+ - [TimewebCloudApi.GcScansListResponse](docs/GcScansListResponse.md)
  - [TimewebCloudApi.GetAccountStatus200Response](docs/GetAccountStatus200Response.md)
  - [TimewebCloudApi.GetAccountStatus403Response](docs/GetAccountStatus403Response.md)
  - [TimewebCloudApi.GetAgentBotMaxBots200Response](docs/GetAgentBotMaxBots200Response.md)
@@ -1421,6 +1426,7 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.MasterPresetOutApi](docs/MasterPresetOutApi.md)
  - [TimewebCloudApi.Meta](docs/Meta.md)
  - [TimewebCloudApi.Meta1](docs/Meta1.md)
+ - [TimewebCloudApi.Meta2](docs/Meta2.md)
  - [TimewebCloudApi.Model](docs/Model.md)
  - [TimewebCloudApi.ModelBatch](docs/ModelBatch.md)
  - [TimewebCloudApi.ModelParamInfo](docs/ModelParamInfo.md)
@@ -1583,6 +1589,7 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.SpamProtectionIsEnabled](docs/SpamProtectionIsEnabled.md)
  - [TimewebCloudApi.SshKey](docs/SshKey.md)
  - [TimewebCloudApi.SshKeyUsedByInner](docs/SshKeyUsedByInner.md)
+ - [TimewebCloudApi.StartGcScanResponse](docs/StartGcScanResponse.md)
  - [TimewebCloudApi.StaticRouteIn](docs/StaticRouteIn.md)
  - [TimewebCloudApi.StaticRouteOut](docs/StaticRouteOut.md)
  - [TimewebCloudApi.StaticRouteResponse](docs/StaticRouteResponse.md)
