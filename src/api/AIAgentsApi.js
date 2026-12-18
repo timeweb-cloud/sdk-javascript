@@ -22,7 +22,7 @@ import CreateAgentEntityLimit201Response from '../model/CreateAgentEntityLimit20
 import CreateAgentV2 from '../model/CreateAgentV2';
 import DeleteAgent from '../model/DeleteAgent';
 import ExportAgentChatsCsv200Response from '../model/ExportAgentChatsCsv200Response';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAgentChatList200Response from '../model/GetAgentChatList200Response';
 import GetAgentChatMessages200Response from '../model/GetAgentChatMessages200Response';
 import GetAgentEntityLimits200Response from '../model/GetAgentEntityLimits200Response';

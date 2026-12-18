@@ -13,7 +13,7 @@
 
 
 import ApiClient from "../ApiClient";
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAgentsTokenPackages200Response from '../model/GetAgentsTokenPackages200Response';
 import GetAiModelParameters200Response from '../model/GetAiModelParameters200Response';
 import GetAiModelTokenPackages200Response from '../model/GetAiModelTokenPackages200Response';

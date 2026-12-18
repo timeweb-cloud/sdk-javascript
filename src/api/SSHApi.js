@@ -16,7 +16,7 @@ import ApiClient from "../ApiClient";
 import AddKeyToServerRequest from '../model/AddKeyToServerRequest';
 import CreateKey201Response from '../model/CreateKey201Response';
 import CreateKeyRequest from '../model/CreateKeyRequest';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetFinances400Response from '../model/GetFinances400Response';
 import GetFinances401Response from '../model/GetFinances401Response';
 import GetFinances429Response from '../model/GetFinances429Response';

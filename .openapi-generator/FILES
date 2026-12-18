@@ -311,6 +311,7 @@ docs/CreateTool.md
 docs/CreateVPC201Response.md
 docs/CreateVpc.md
 docs/CrispIntegration.md
+docs/DailyDeduction.md
 docs/DatabaseAdmin.md
 docs/DatabaseAdminInstancesInner.md
 docs/DatabaseCluster.md
@@ -348,6 +349,10 @@ docs/DedicatedServerPresetCpu.md
 docs/DedicatedServerPresetDisk.md
 docs/DedicatedServerPresetMemory.md
 docs/DedicatedServersApi.md
+docs/DeductionService.md
+docs/DeductionServiceParentResource.md
+docs/DeductionServiceProject.md
+docs/DeductionTopUp.md
 docs/DeleteAgent.md
 docs/DeleteBalancer200Response.md
 docs/DeleteCluster200Response.md
@@ -418,8 +423,10 @@ docs/Frameworks.md
 docs/Free.md
 docs/GcScanOut.md
 docs/GcScansListResponse.md
+docs/GetAccountDeductions200Response.md
+docs/GetAccountDeductions200ResponseMeta.md
+docs/GetAccountDeductions403Response.md
 docs/GetAccountStatus200Response.md
-docs/GetAccountStatus403Response.md
 docs/GetAgentBotMaxBots200Response.md
 docs/GetAgentBotMaxBots200ResponseMeta.md
 docs/GetAgentBotMaxBotsByAgent200Response.md
@@ -1285,6 +1292,7 @@ src/model/CreateTool.js
 src/model/CreateVPC201Response.js
 src/model/CreateVpc.js
 src/model/CrispIntegration.js
+src/model/DailyDeduction.js
 src/model/DatabaseAdmin.js
 src/model/DatabaseAdminInstancesInner.js
 src/model/DatabaseCluster.js
@@ -1320,6 +1328,10 @@ src/model/DedicatedServerPreset.js
 src/model/DedicatedServerPresetCpu.js
 src/model/DedicatedServerPresetDisk.js
 src/model/DedicatedServerPresetMemory.js
+src/model/DeductionService.js
+src/model/DeductionServiceParentResource.js
+src/model/DeductionServiceProject.js
+src/model/DeductionTopUp.js
 src/model/DeleteAgent.js
 src/model/DeleteBalancer200Response.js
 src/model/DeleteCluster200Response.js
@@ -1387,8 +1399,10 @@ src/model/Frameworks.js
 src/model/Free.js
 src/model/GcScanOut.js
 src/model/GcScansListResponse.js
+src/model/GetAccountDeductions200Response.js
+src/model/GetAccountDeductions200ResponseMeta.js
+src/model/GetAccountDeductions403Response.js
 src/model/GetAccountStatus200Response.js
-src/model/GetAccountStatus403Response.js
 src/model/GetAgentBotMaxBots200Response.js
 src/model/GetAgentBotMaxBots200ResponseMeta.js
 src/model/GetAgentBotMaxBotsByAgent200Response.js
@@ -2235,6 +2249,7 @@ test/model/CreateTool.spec.js
 test/model/CreateVPC201Response.spec.js
 test/model/CreateVpc.spec.js
 test/model/CrispIntegration.spec.js
+test/model/DailyDeduction.spec.js
 test/model/DatabaseAdmin.spec.js
 test/model/DatabaseAdminInstancesInner.spec.js
 test/model/DatabaseCluster.spec.js
@@ -2270,6 +2285,10 @@ test/model/DedicatedServerPreset.spec.js
 test/model/DedicatedServerPresetCpu.spec.js
 test/model/DedicatedServerPresetDisk.spec.js
 test/model/DedicatedServerPresetMemory.spec.js
+test/model/DeductionService.spec.js
+test/model/DeductionServiceParentResource.spec.js
+test/model/DeductionServiceProject.spec.js
+test/model/DeductionTopUp.spec.js
 test/model/DeleteAgent.spec.js
 test/model/DeleteBalancer200Response.spec.js
 test/model/DeleteCluster200Response.spec.js
@@ -2337,8 +2356,10 @@ test/model/Frameworks.spec.js
 test/model/Free.spec.js
 test/model/GcScanOut.spec.js
 test/model/GcScansListResponse.spec.js
+test/model/GetAccountDeductions200Response.spec.js
+test/model/GetAccountDeductions200ResponseMeta.spec.js
+test/model/GetAccountDeductions403Response.spec.js
 test/model/GetAccountStatus200Response.spec.js
-test/model/GetAccountStatus403Response.spec.js
 test/model/GetAgentBotMaxBots200Response.spec.js
 test/model/GetAgentBotMaxBots200ResponseMeta.spec.js
 test/model/GetAgentBotMaxBotsByAgent200Response.spec.js

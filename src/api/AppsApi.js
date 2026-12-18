@@ -23,7 +23,7 @@ import CreateAppV2 from '../model/CreateAppV2';
 import CreateAppV2201Response from '../model/CreateAppV2201Response';
 import CreateDeploy201Response from '../model/CreateDeploy201Response';
 import CreateDeployRequest from '../model/CreateDeployRequest';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAppDeploys200Response from '../model/GetAppDeploys200Response';
 import GetAppLogs200Response from '../model/GetAppLogs200Response';
 import GetApps200Response from '../model/GetApps200Response';

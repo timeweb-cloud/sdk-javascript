@@ -21,7 +21,7 @@ import CreateMultipleDomainMailboxes201Response from '../model/CreateMultipleDom
 import CreateMultipleDomainMailboxesRequest from '../model/CreateMultipleDomainMailboxesRequest';
 import CreateMultipleDomainMailboxesV2201Response from '../model/CreateMultipleDomainMailboxesV2201Response';
 import CreateMultipleDomainMailboxesV2RequestInner from '../model/CreateMultipleDomainMailboxesV2RequestInner';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAllMailboxesV2200Response from '../model/GetAllMailboxesV2200Response';
 import GetDomainMailInfo200Response from '../model/GetDomainMailInfo200Response';
 import GetFinances400Response from '../model/GetFinances400Response';

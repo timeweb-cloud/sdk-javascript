@@ -13,6 +13,8 @@
 
 
 import ApiClient from "../ApiClient";
+import GetAccountDeductions200Response from '../model/GetAccountDeductions200Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetFinances200Response from '../model/GetFinances200Response';
 import GetFinances400Response from '../model/GetFinances400Response';
 import GetFinances401Response from '../model/GetFinances401Response';
@@ -38,6 +40,59 @@ export default class PaymentsApi {
         this.apiClient = apiClient || ApiClient.instance;
     }
 
+
+    /**
+     * Callback function to receive the result of the getAccountDeductions operation.
+     * @callback module:api/PaymentsApi~getAccountDeductionsCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/GetAccountDeductions200Response} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Получение истории списаний
+     * Возвращает списания и пополнения баланса аккаунта по дням. Для запроса нужен доступ к разделу «Финансы».  **История доступна с 1 мая 2026 года.** Если `date_from` раньше этой даты, API вернёт данные с 1 мая. Если `date_to` тоже раньше этой даты, массив `deductions` будет пустым.  Обе даты входят в период. Границы дня определяются по московскому времени (UTC+3). Чтобы получить данные за один день, укажите одинаковые даты. Если `date_to` в будущем, период заканчивается текущим днём.  API возвращает только дни со списаниями или пополнениями. Пагинации нет. При ошибке `too_many_charges` сократите период запроса.
+     * @param {Date} dateFrom Начало периода в формате `YYYY-MM-DD`.
+     * @param {Date} dateTo Конец периода в формате `YYYY-MM-DD`. Дата должна быть не раньше `date_from`.
+     * @param {Object} opts Optional parameters
+     * @param {module:model/String} [grouping = 'service_type')] Группировка списаний внутри дня. `service_type` объединяет списания по типу услуги, проекту и типу списания. `resource` дополнительно разделяет их по ресурсам. Если ресурс за день сменил проект, списания по каждому проекту возвращаются отдельно.
+     * @param {module:api/PaymentsApi~getAccountDeductionsCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/GetAccountDeductions200Response}
+     */
+    getAccountDeductions(dateFrom, dateTo, opts, callback) {
+      opts = opts || {};
+      let postBody = null;
+      // verify the required parameter 'dateFrom' is set
+      if (dateFrom === undefined || dateFrom === null) {
+        throw new Error("Missing the required parameter 'dateFrom' when calling getAccountDeductions");
+      }
+      // verify the required parameter 'dateTo' is set
+      if (dateTo === undefined || dateTo === null) {
+        throw new Error("Missing the required parameter 'dateTo' when calling getAccountDeductions");
+      }
+
+      let pathParams = {
+      };
+      let queryParams = {
+        'date_from': dateFrom,
+        'date_to': dateTo,
+        'grouping': opts['grouping']
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = GetAccountDeductions200Response;
+      return this.apiClient.callApi(
+        '/api/v1/account/charges', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
 
     /**
      * Callback function to receive the result of the getFinances operation.

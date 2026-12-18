@@ -19,7 +19,7 @@ import CreateBalancer200Response from '../model/CreateBalancer200Response';
 import CreateBalancerRule200Response from '../model/CreateBalancerRule200Response';
 import CreateRule from '../model/CreateRule';
 import DeleteBalancer200Response from '../model/DeleteBalancer200Response';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetBalancerIPs200Response from '../model/GetBalancerIPs200Response';
 import GetBalancerRules200Response from '../model/GetBalancerRules200Response';
 import GetBalancers200Response from '../model/GetBalancers200Response';

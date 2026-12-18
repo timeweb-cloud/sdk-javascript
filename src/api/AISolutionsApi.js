@@ -19,7 +19,7 @@ import ConnectTelegram from '../model/ConnectTelegram';
 import CreateAiSolution from '../model/CreateAiSolution';
 import CreateAiSolution201Response from '../model/CreateAiSolution201Response';
 import ErrorResponse from '../model/ErrorResponse';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAiSolutionChatStatus200Response from '../model/GetAiSolutionChatStatus200Response';
 import GetAiSolutionMainChatHistory200Response from '../model/GetAiSolutionMainChatHistory200Response';
 import GetFinances400Response from '../model/GetFinances400Response';

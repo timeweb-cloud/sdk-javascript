@@ -665,6 +665,7 @@ Class | Method | HTTP request | Description
 *TimewebCloudApi.NetworkDrivesApi* | [**mountNetworkDrive**](docs/NetworkDrivesApi.md#mountNetworkDrive) | **POST** /api/v1/network-drives/{network_drive_id}/mount | Подключить сетевой диск к сервису
 *TimewebCloudApi.NetworkDrivesApi* | [**unmountNetworkDrive**](docs/NetworkDrivesApi.md#unmountNetworkDrive) | **POST** /api/v1/network-drives/{network_drive_id}/unmount | Отключить сетевой диск от сервиса
 *TimewebCloudApi.NetworkDrivesApi* | [**updateNetworkDrive**](docs/NetworkDrivesApi.md#updateNetworkDrive) | **PATCH** /api/v1/network-drives/{network_drive_id} | Изменение сетевого диска по ID
+*TimewebCloudApi.PaymentsApi* | [**getAccountDeductions**](docs/PaymentsApi.md#getAccountDeductions) | **GET** /api/v1/account/charges | Получение истории списаний
 *TimewebCloudApi.PaymentsApi* | [**getFinances**](docs/PaymentsApi.md#getFinances) | **GET** /api/v1/account/finances | Получение платежной информации
 *TimewebCloudApi.PaymentsApi* | [**getServicePrices**](docs/PaymentsApi.md#getServicePrices) | **GET** /api/v1/account/services/cost | Получение стоимости сервисов
 *TimewebCloudApi.ProjectsApi* | [**addBalancerToProject**](docs/ProjectsApi.md#addBalancerToProject) | **POST** /api/v1/projects/{project_id}/resources/balancers | Добавление балансировщика в проект
@@ -1089,6 +1090,7 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.CreateVPC201Response](docs/CreateVPC201Response.md)
  - [TimewebCloudApi.CreateVpc](docs/CreateVpc.md)
  - [TimewebCloudApi.CrispIntegration](docs/CrispIntegration.md)
+ - [TimewebCloudApi.DailyDeduction](docs/DailyDeduction.md)
  - [TimewebCloudApi.DatabaseAdmin](docs/DatabaseAdmin.md)
  - [TimewebCloudApi.DatabaseAdminInstancesInner](docs/DatabaseAdminInstancesInner.md)
  - [TimewebCloudApi.DatabaseCluster](docs/DatabaseCluster.md)
@@ -1124,6 +1126,10 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.DedicatedServerPresetCpu](docs/DedicatedServerPresetCpu.md)
  - [TimewebCloudApi.DedicatedServerPresetDisk](docs/DedicatedServerPresetDisk.md)
  - [TimewebCloudApi.DedicatedServerPresetMemory](docs/DedicatedServerPresetMemory.md)
+ - [TimewebCloudApi.DeductionService](docs/DeductionService.md)
+ - [TimewebCloudApi.DeductionServiceParentResource](docs/DeductionServiceParentResource.md)
+ - [TimewebCloudApi.DeductionServiceProject](docs/DeductionServiceProject.md)
+ - [TimewebCloudApi.DeductionTopUp](docs/DeductionTopUp.md)
  - [TimewebCloudApi.DeleteAgent](docs/DeleteAgent.md)
  - [TimewebCloudApi.DeleteBalancer200Response](docs/DeleteBalancer200Response.md)
  - [TimewebCloudApi.DeleteCluster200Response](docs/DeleteCluster200Response.md)
@@ -1191,8 +1197,10 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.Free](docs/Free.md)
  - [TimewebCloudApi.GcScanOut](docs/GcScanOut.md)
  - [TimewebCloudApi.GcScansListResponse](docs/GcScansListResponse.md)
+ - [TimewebCloudApi.GetAccountDeductions200Response](docs/GetAccountDeductions200Response.md)
+ - [TimewebCloudApi.GetAccountDeductions200ResponseMeta](docs/GetAccountDeductions200ResponseMeta.md)
+ - [TimewebCloudApi.GetAccountDeductions403Response](docs/GetAccountDeductions403Response.md)
  - [TimewebCloudApi.GetAccountStatus200Response](docs/GetAccountStatus200Response.md)
- - [TimewebCloudApi.GetAccountStatus403Response](docs/GetAccountStatus403Response.md)
  - [TimewebCloudApi.GetAgentBotMaxBots200Response](docs/GetAgentBotMaxBots200Response.md)
  - [TimewebCloudApi.GetAgentBotMaxBots200ResponseMeta](docs/GetAgentBotMaxBots200ResponseMeta.md)
  - [TimewebCloudApi.GetAgentBotMaxBotsByAgent200Response](docs/GetAgentBotMaxBotsByAgent200Response.md)

@@ -28,7 +28,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new TimewebCloudApi.GetAccountStatus403Response();
+    instance = new TimewebCloudApi.GetAccountDeductions200ResponseMeta();
   });
 
   var getProperty = function(object, getter, property) {
@@ -47,34 +47,16 @@
       object[property] = value;
   }
 
-  describe('GetAccountStatus403Response', function() {
-    it('should create an instance of GetAccountStatus403Response', function() {
-      // uncomment below and update the code to test GetAccountStatus403Response
-      //var instance = new TimewebCloudApi.GetAccountStatus403Response();
-      //expect(instance).to.be.a(TimewebCloudApi.GetAccountStatus403Response);
+  describe('GetAccountDeductions200ResponseMeta', function() {
+    it('should create an instance of GetAccountDeductions200ResponseMeta', function() {
+      // uncomment below and update the code to test GetAccountDeductions200ResponseMeta
+      //var instance = new TimewebCloudApi.GetAccountDeductions200ResponseMeta();
+      //expect(instance).to.be.a(TimewebCloudApi.GetAccountDeductions200ResponseMeta);
     });
 
-    it('should have the property statusCode (base name: "status_code")', function() {
-      // uncomment below and update the code to test the property statusCode
-      //var instance = new TimewebCloudApi.GetAccountStatus403Response();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property message (base name: "message")', function() {
-      // uncomment below and update the code to test the property message
-      //var instance = new TimewebCloudApi.GetAccountStatus403Response();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property errorCode (base name: "error_code")', function() {
-      // uncomment below and update the code to test the property errorCode
-      //var instance = new TimewebCloudApi.GetAccountStatus403Response();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property responseId (base name: "response_id")', function() {
-      // uncomment below and update the code to test the property responseId
-      //var instance = new TimewebCloudApi.GetAccountStatus403Response();
+    it('should have the property total (base name: "total")', function() {
+      // uncomment below and update the code to test the property total
+      //var instance = new TimewebCloudApi.GetAccountDeductions200ResponseMeta();
       //expect(instance).to.be();
     });
 

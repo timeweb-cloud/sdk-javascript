@@ -309,6 +309,7 @@ import CreateTool from './model/CreateTool';
 import CreateVPC201Response from './model/CreateVPC201Response';
 import CreateVpc from './model/CreateVpc';
 import CrispIntegration from './model/CrispIntegration';
+import DailyDeduction from './model/DailyDeduction';
 import DatabaseAdmin from './model/DatabaseAdmin';
 import DatabaseAdminInstancesInner from './model/DatabaseAdminInstancesInner';
 import DatabaseCluster from './model/DatabaseCluster';
@@ -344,6 +345,10 @@ import DedicatedServerPreset from './model/DedicatedServerPreset';
 import DedicatedServerPresetCpu from './model/DedicatedServerPresetCpu';
 import DedicatedServerPresetDisk from './model/DedicatedServerPresetDisk';
 import DedicatedServerPresetMemory from './model/DedicatedServerPresetMemory';
+import DeductionService from './model/DeductionService';
+import DeductionServiceParentResource from './model/DeductionServiceParentResource';
+import DeductionServiceProject from './model/DeductionServiceProject';
+import DeductionTopUp from './model/DeductionTopUp';
 import DeleteAgent from './model/DeleteAgent';
 import DeleteBalancer200Response from './model/DeleteBalancer200Response';
 import DeleteCluster200Response from './model/DeleteCluster200Response';
@@ -411,8 +416,10 @@ import Frameworks from './model/Frameworks';
 import Free from './model/Free';
 import GcScanOut from './model/GcScanOut';
 import GcScansListResponse from './model/GcScansListResponse';
+import GetAccountDeductions200Response from './model/GetAccountDeductions200Response';
+import GetAccountDeductions200ResponseMeta from './model/GetAccountDeductions200ResponseMeta';
+import GetAccountDeductions403Response from './model/GetAccountDeductions403Response';
 import GetAccountStatus200Response from './model/GetAccountStatus200Response';
-import GetAccountStatus403Response from './model/GetAccountStatus403Response';
 import GetAgentBotMaxBots200Response from './model/GetAgentBotMaxBots200Response';
 import GetAgentBotMaxBots200ResponseMeta from './model/GetAgentBotMaxBots200ResponseMeta';
 import GetAgentBotMaxBotsByAgent200Response from './model/GetAgentBotMaxBotsByAgent200Response';
@@ -2780,6 +2787,12 @@ export {
     CrispIntegration,
 
     /**
+     * The DailyDeduction model constructor.
+     * @property {module:model/DailyDeduction}
+     */
+    DailyDeduction,
+
+    /**
      * The DatabaseAdmin model constructor.
      * @property {module:model/DatabaseAdmin}
      */
@@ -2988,6 +3001,30 @@ export {
      * @property {module:model/DedicatedServerPresetMemory}
      */
     DedicatedServerPresetMemory,
+
+    /**
+     * The DeductionService model constructor.
+     * @property {module:model/DeductionService}
+     */
+    DeductionService,
+
+    /**
+     * The DeductionServiceParentResource model constructor.
+     * @property {module:model/DeductionServiceParentResource}
+     */
+    DeductionServiceParentResource,
+
+    /**
+     * The DeductionServiceProject model constructor.
+     * @property {module:model/DeductionServiceProject}
+     */
+    DeductionServiceProject,
+
+    /**
+     * The DeductionTopUp model constructor.
+     * @property {module:model/DeductionTopUp}
+     */
+    DeductionTopUp,
 
     /**
      * The DeleteAgent model constructor.
@@ -3392,16 +3429,28 @@ export {
     GcScansListResponse,
 
     /**
+     * The GetAccountDeductions200Response model constructor.
+     * @property {module:model/GetAccountDeductions200Response}
+     */
+    GetAccountDeductions200Response,
+
+    /**
+     * The GetAccountDeductions200ResponseMeta model constructor.
+     * @property {module:model/GetAccountDeductions200ResponseMeta}
+     */
+    GetAccountDeductions200ResponseMeta,
+
+    /**
+     * The GetAccountDeductions403Response model constructor.
+     * @property {module:model/GetAccountDeductions403Response}
+     */
+    GetAccountDeductions403Response,
+
+    /**
      * The GetAccountStatus200Response model constructor.
      * @property {module:model/GetAccountStatus200Response}
      */
     GetAccountStatus200Response,
-
-    /**
-     * The GetAccountStatus403Response model constructor.
-     * @property {module:model/GetAccountStatus403Response}
-     */
-    GetAccountStatus403Response,
 
     /**
      * The GetAgentBotMaxBots200Response model constructor.

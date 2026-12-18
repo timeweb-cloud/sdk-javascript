@@ -25,7 +25,7 @@ import CreateServerDiskBackupRequest from '../model/CreateServerDiskBackupReques
 import CreateServerDiskRequest from '../model/CreateServerDiskRequest';
 import DeleteServer200Response from '../model/DeleteServer200Response';
 import DeleteServerIPRequest from '../model/DeleteServerIPRequest';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetConfigurators200Response from '../model/GetConfigurators200Response';
 import GetDatabaseAutoBackupsSettings200Response from '../model/GetDatabaseAutoBackupsSettings200Response';
 import GetFinances400Response from '../model/GetFinances400Response';

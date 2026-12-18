@@ -1,4 +1,4 @@
-# TimewebCloudApi.GetAccountStatus403Response
+# TimewebCloudApi.GetAccountDeductions403Response
 
 ## Properties
 

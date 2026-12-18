@@ -29,7 +29,7 @@ import DbParametersByType from '../model/DbParametersByType';
 import DbsCreateBackup from '../model/DbsCreateBackup';
 import DbsUpdateBackup from '../model/DbsUpdateBackup';
 import DeleteDatabaseCluster200Response from '../model/DeleteDatabaseCluster200Response';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetDatabaseAutoBackupsSettings200Response from '../model/GetDatabaseAutoBackupsSettings200Response';
 import GetDatabaseBackup200Response from '../model/GetDatabaseBackup200Response';
 import GetDatabaseBackups200Response from '../model/GetDatabaseBackups200Response';

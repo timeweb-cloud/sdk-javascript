@@ -48,6 +48,16 @@
   }
 
   describe('PaymentsApi', function() {
+    describe('getAccountDeductions', function() {
+      it('should call getAccountDeductions successfully', function(done) {
+        //uncomment below and update the code to test getAccountDeductions
+        //instance.getAccountDeductions(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('getFinances', function() {
       it('should call getFinances successfully', function(done) {
         //uncomment below and update the code to test getFinances

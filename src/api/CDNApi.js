@@ -18,7 +18,7 @@ import AddCertificate from '../model/AddCertificate';
 import ClearCache from '../model/ClearCache';
 import CreateCdnResource201Response from '../model/CreateCdnResource201Response';
 import CreateHttpResource from '../model/CreateHttpResource';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetCdnCertificateTasks200Response from '../model/GetCdnCertificateTasks200Response';
 import GetCdnCertificates200Response from '../model/GetCdnCertificates200Response';
 import GetCdnOriginNodes200Response from '../model/GetCdnOriginNodes200Response';

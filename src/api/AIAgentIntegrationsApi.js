@@ -18,7 +18,7 @@ import CreateBot from '../model/CreateBot';
 import CreateCrispIntegration from '../model/CreateCrispIntegration';
 import CreateJivoIntegration from '../model/CreateJivoIntegration';
 import CreateMaxBot from '../model/CreateMaxBot';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAgentBotMaxBots200Response from '../model/GetAgentBotMaxBots200Response';
 import GetAgentBotMaxBotsByAgent200Response from '../model/GetAgentBotMaxBotsByAgent200Response';
 import GetAgentBotTelegramBots200Response from '../model/GetAgentBotTelegramBots200Response';

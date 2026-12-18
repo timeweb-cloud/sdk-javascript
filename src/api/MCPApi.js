@@ -17,7 +17,7 @@ import AuthorizeUrl from '../model/AuthorizeUrl';
 import ConnectAgentTool from '../model/ConnectAgentTool';
 import CreateAgentTool201Response from '../model/CreateAgentTool201Response';
 import CreateTool from '../model/CreateTool';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAgentToolTemplatePrices200Response from '../model/GetAgentToolTemplatePrices200Response';
 import GetAgentToolTemplates200Response from '../model/GetAgentToolTemplates200Response';
 import GetAgentTools200Response from '../model/GetAgentTools200Response';

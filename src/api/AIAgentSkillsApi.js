@@ -16,7 +16,7 @@ import ApiClient from "../ApiClient";
 import ConnectSkills from '../model/ConnectSkills';
 import CreateAgentSkill201Response from '../model/CreateAgentSkill201Response';
 import CreateSkill from '../model/CreateSkill';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAgentSkill200Response from '../model/GetAgentSkill200Response';
 import GetAgentSkillCatalog200Response from '../model/GetAgentSkillCatalog200Response';
 import GetAgentSkillLibrary200Response from '../model/GetAgentSkillLibrary200Response';

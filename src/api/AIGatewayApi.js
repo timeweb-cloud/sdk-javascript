@@ -17,7 +17,7 @@ import CreateAiKey from '../model/CreateAiKey';
 import CreateAiKey201Response from '../model/CreateAiKey201Response';
 import CreateAiKeyLimit from '../model/CreateAiKeyLimit';
 import CreateAiKeyLimit201Response from '../model/CreateAiKeyLimit201Response';
-import GetAccountStatus403Response from '../model/GetAccountStatus403Response';
+import GetAccountDeductions403Response from '../model/GetAccountDeductions403Response';
 import GetAiKeyCallsStatistic200Response from '../model/GetAiKeyCallsStatistic200Response';
 import GetAiKeyLimits200Response from '../model/GetAiKeyLimits200Response';
 import GetAiKeyModelsStatistic200Response from '../model/GetAiKeyModelsStatistic200Response';
