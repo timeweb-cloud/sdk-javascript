@@ -118,6 +118,16 @@
         done();
       });
     });
+    describe('getImageUploadUrl', function() {
+      it('should call getImageUploadUrl successfully', function(done) {
+        //uncomment below and update the code to test getImageUploadUrl
+        //instance.getImageUploadUrl(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('getImages', function() {
       it('should call getImages successfully', function(done) {
         //uncomment below and update the code to test getImages

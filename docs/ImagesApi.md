@@ -11,6 +11,7 @@ Method | HTTP request | Description
 [**getImage**](ImagesApi.md#getImage) | **GET** /api/v1/images/{image_id} | Получение информации о образе
 [**getImageDownloadURL**](ImagesApi.md#getImageDownloadURL) | **GET** /api/v1/images/{image_id}/download-url/{image_url_id} | Получение информации о ссылке на скачивание образа
 [**getImageDownloadURLs**](ImagesApi.md#getImageDownloadURLs) | **GET** /api/v1/images/{image_id}/download-url | Получение информации о ссылках на скачивание образов
+[**getImageUploadUrl**](ImagesApi.md#getImageUploadUrl) | **GET** /api/v1/images/{image_id}/upload-url | Получение ссылки на загрузку образа
 [**getImages**](ImagesApi.md#getImages) | **GET** /api/v1/images | Получение списка образов
 [**updateImage**](ImagesApi.md#updateImage) | **PATCH** /api/v1/images/{image_id} | Обновление информации о образе
 [**uploadImage**](ImagesApi.md#uploadImage) | **POST** /api/v1/images/{image_id} | Загрузка образа
@@ -23,7 +24,7 @@ Method | HTTP request | Description
 
 Создание образа
 
-Чтобы создать образ, отправьте POST запрос в &#x60;/api/v1/images&#x60;, задав необходимые атрибуты.   Для загрузки собственного образа вам нужно отправить параметры &#x60;location&#x60;, &#x60;os&#x60; и не указывать &#x60;disk_id&#x60;. Поддерживается два способа загрузки:  1. По ссылке. Для этого укажите &#x60;upload_url&#x60; с ссылкой на загрузку образа 2. Из файла. Для этого воспользуйтесь методом POST &#x60;/api/v1/images/{image_id}&#x60; Образ будет создан с использованием предоставленной информации.    Тело ответа будет содержать объект JSON с информацией о созданном образе.
+Чтобы создать образ, отправьте запрос POST в &#x60;/api/v1/images&#x60;. В ответе вы получите объект &#x60;image&#x60; с информацией об образе.  Для загрузки собственного образа укажите &#x60;location&#x60; и &#x60;os&#x60;. Не передавайте &#x60;disk_id&#x60;.  1. Для загрузки по ссылке укажите адрес файла в &#x60;upload_url&#x60;. 2. Для загрузки с компьютера не передавайте &#x60;upload_url&#x60;. API создаст запись об образе со статусом &#x60;new&#x60;. Используйте &#x60;image.id&#x60; из ответа, чтобы получить ссылку для загрузки файла через &#x60;GET /api/v1/images/{image_id}/upload-url&#x60;.
 
 ### Example
 
@@ -361,6 +362,55 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**ImageDownloadsResponse**](ImageDownloadsResponse.md)
+
+### Authorization
+
+[Bearer](../README.md#Bearer)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json
+
+
+## getImageUploadUrl
+
+> ImageUploadResponse getImageUploadUrl(imageId)
+
+Получение ссылки на загрузку образа
+
+Чтобы получить ссылку на загрузку образа, отправьте запрос GET в &#x60;/api/v1/images/{image_id}/upload-url&#x60;.  В ответе вы получите объект &#x60;upload&#x60;. Для загрузки образа отправьте POST-запрос по адресу из поля &#x60;upload.url&#x60;, передав файл в поле &#x60;file&#x60; в формате &#x60;multipart/form-data&#x60;.
+
+### Example
+
+```javascript
+import TimewebCloudApi from 'timeweb_cloud_api';
+let defaultClient = TimewebCloudApi.ApiClient.instance;
+// Configure Bearer (JWT) access token for authorization: Bearer
+let Bearer = defaultClient.authentications['Bearer'];
+Bearer.accessToken = "YOUR ACCESS TOKEN"
+
+let apiInstance = new TimewebCloudApi.ImagesApi();
+let imageId = "imageId_example"; // String | ID образа.
+apiInstance.getImageUploadUrl(imageId, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **imageId** | **String**| ID образа. | 
+
+### Return type
+
+[**ImageUploadResponse**](ImageUploadResponse.md)
 
 ### Authorization
 

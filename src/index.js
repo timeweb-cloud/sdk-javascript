@@ -604,6 +604,8 @@ import ImageInAPI from './model/ImageInAPI';
 import ImageOutResponse from './model/ImageOutResponse';
 import ImageStatus from './model/ImageStatus';
 import ImageUpdateAPI from './model/ImageUpdateAPI';
+import ImageUploadResponse from './model/ImageUploadResponse';
+import ImageUploadUrlOut from './model/ImageUploadUrlOut';
 import ImageUrlAuth from './model/ImageUrlAuth';
 import ImageUrlIn from './model/ImageUrlIn';
 import ImagesOutResponse from './model/ImagesOutResponse';
@@ -4555,6 +4557,18 @@ export {
      * @property {module:model/ImageUpdateAPI}
      */
     ImageUpdateAPI,
+
+    /**
+     * The ImageUploadResponse model constructor.
+     * @property {module:model/ImageUploadResponse}
+     */
+    ImageUploadResponse,
+
+    /**
+     * The ImageUploadUrlOut model constructor.
+     * @property {module:model/ImageUploadUrlOut}
+     */
+    ImageUploadUrlOut,
 
     /**
      * The ImageUrlAuth model constructor.

@@ -575,6 +575,7 @@ Class | Method | HTTP request | Description
 *TimewebCloudApi.ImagesApi* | [**getImage**](docs/ImagesApi.md#getImage) | **GET** /api/v1/images/{image_id} | Получение информации о образе
 *TimewebCloudApi.ImagesApi* | [**getImageDownloadURL**](docs/ImagesApi.md#getImageDownloadURL) | **GET** /api/v1/images/{image_id}/download-url/{image_url_id} | Получение информации о ссылке на скачивание образа
 *TimewebCloudApi.ImagesApi* | [**getImageDownloadURLs**](docs/ImagesApi.md#getImageDownloadURLs) | **GET** /api/v1/images/{image_id}/download-url | Получение информации о ссылках на скачивание образов
+*TimewebCloudApi.ImagesApi* | [**getImageUploadUrl**](docs/ImagesApi.md#getImageUploadUrl) | **GET** /api/v1/images/{image_id}/upload-url | Получение ссылки на загрузку образа
 *TimewebCloudApi.ImagesApi* | [**getImages**](docs/ImagesApi.md#getImages) | **GET** /api/v1/images | Получение списка образов
 *TimewebCloudApi.ImagesApi* | [**updateImage**](docs/ImagesApi.md#updateImage) | **PATCH** /api/v1/images/{image_id} | Обновление информации о образе
 *TimewebCloudApi.ImagesApi* | [**uploadImage**](docs/ImagesApi.md#uploadImage) | **POST** /api/v1/images/{image_id} | Загрузка образа
@@ -1385,6 +1386,8 @@ Class | Method | HTTP request | Description
  - [TimewebCloudApi.ImageOutResponse](docs/ImageOutResponse.md)
  - [TimewebCloudApi.ImageStatus](docs/ImageStatus.md)
  - [TimewebCloudApi.ImageUpdateAPI](docs/ImageUpdateAPI.md)
+ - [TimewebCloudApi.ImageUploadResponse](docs/ImageUploadResponse.md)
+ - [TimewebCloudApi.ImageUploadUrlOut](docs/ImageUploadUrlOut.md)
  - [TimewebCloudApi.ImageUrlAuth](docs/ImageUrlAuth.md)
  - [TimewebCloudApi.ImageUrlIn](docs/ImageUrlIn.md)
  - [TimewebCloudApi.ImagesOutResponse](docs/ImagesOutResponse.md)

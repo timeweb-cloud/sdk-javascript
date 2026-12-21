@@ -24,6 +24,7 @@ import ImageDownloadsResponse from '../model/ImageDownloadsResponse';
 import ImageInAPI from '../model/ImageInAPI';
 import ImageOutResponse from '../model/ImageOutResponse';
 import ImageUpdateAPI from '../model/ImageUpdateAPI';
+import ImageUploadResponse from '../model/ImageUploadResponse';
 import ImageUrlIn from '../model/ImageUrlIn';
 import ImagesOutResponse from '../model/ImagesOutResponse';
 import UploadSuccessfulResponse from '../model/UploadSuccessfulResponse';
@@ -57,7 +58,7 @@ export default class ImagesApi {
 
     /**
      * Создание образа
-     * Чтобы создать образ, отправьте POST запрос в `/api/v1/images`, задав необходимые атрибуты.   Для загрузки собственного образа вам нужно отправить параметры `location`, `os` и не указывать `disk_id`. Поддерживается два способа загрузки:  1. По ссылке. Для этого укажите `upload_url` с ссылкой на загрузку образа 2. Из файла. Для этого воспользуйтесь методом POST `/api/v1/images/{image_id}` Образ будет создан с использованием предоставленной информации.    Тело ответа будет содержать объект JSON с информацией о созданном образе.
+     * Чтобы создать образ, отправьте запрос POST в `/api/v1/images`. В ответе вы получите объект `image` с информацией об образе.  Для загрузки собственного образа укажите `location` и `os`. Не передавайте `disk_id`.  1. Для загрузки по ссылке укажите адрес файла в `upload_url`. 2. Для загрузки с компьютера не передавайте `upload_url`. API создаст запись об образе со статусом `new`. Используйте `image.id` из ответа, чтобы получить ссылку для загрузки файла через `GET /api/v1/images/{image_id}/upload-url`.
      * @param {module:model/ImageInAPI} imageInAPI 
      * @param {module:api/ImagesApi~createImageCallback} callback The callback function, accepting three arguments: error, data, response
      * data is of type: {@link module:model/ImageOutResponse}
@@ -363,6 +364,49 @@ export default class ImagesApi {
       let returnType = ImageDownloadsResponse;
       return this.apiClient.callApi(
         '/api/v1/images/{image_id}/download-url', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the getImageUploadUrl operation.
+     * @callback module:api/ImagesApi~getImageUploadUrlCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/ImageUploadResponse} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * Получение ссылки на загрузку образа
+     * Чтобы получить ссылку на загрузку образа, отправьте запрос GET в `/api/v1/images/{image_id}/upload-url`.  В ответе вы получите объект `upload`. Для загрузки образа отправьте POST-запрос по адресу из поля `upload.url`, передав файл в поле `file` в формате `multipart/form-data`.
+     * @param {String} imageId ID образа.
+     * @param {module:api/ImagesApi~getImageUploadUrlCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/ImageUploadResponse}
+     */
+    getImageUploadUrl(imageId, callback) {
+      let postBody = null;
+      // verify the required parameter 'imageId' is set
+      if (imageId === undefined || imageId === null) {
+        throw new Error("Missing the required parameter 'imageId' when calling getImageUploadUrl");
+      }
+
+      let pathParams = {
+        'image_id': imageId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['Bearer'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = ImageUploadResponse;
+      return this.apiClient.callApi(
+        '/api/v1/images/{image_id}/upload-url', 'GET',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );
